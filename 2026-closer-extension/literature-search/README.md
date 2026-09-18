@@ -1,7 +1,5 @@
 # Literature Search: Quantum + Low-Code / No-Code / Visual Programming
 
-**Last updated: 18.09.2026**
-
 This README documents the literature searches conducted across major academic databases for publications related to **quantum computing/programming** and **low-code, no-code, or visual programming**.
 
 The search was conducted using different spellings and formulations of low-code/no-code and visual programming. After retrieving the results, the publications were screened to determine whether they actually describe, implement, or use a quantum low-code, no-code, or visual programming platform/approach.
@@ -19,7 +17,7 @@ The following search terms and different spellings were used:
 
 The general search logic was:
 
-> **Quantum** AND (**low-code** OR **low code** OR **no-code** OR **no code** OR **visual programming**)
+> **quantum** AND (**low-code** OR **low code** OR **no-code** OR **no code** OR **visual programming**)
 
 The search results were then scanned manually to identify whether a quantum low-code platform was actually present.
 
