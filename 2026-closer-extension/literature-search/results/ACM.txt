@@ -1,0 +1,58 @@
+Klementyna Jankiewicz, Piotr Migdal, and Pawel Grabarz. 2022. Virtual Lab by Quantum Flytrap: Interactive simulation of quantum mechanics. In Extended Abstracts of the 2022 CHI Conference on Human Factors in Computing Systems (CHI EA '22). Association for Computing Machinery, New York, NY, USA, Article 175, 1–4. https://doi.org/10.1145/3491101.3519885
+
+Hyeok Kim, Mingyoung Jessica Jeng, and Kaitlin N Smith. 2025. Toward Human-Quantum Computer Interaction: Interface Techniques for Usable Quantum Computing. In Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI '25). Association for Computing Machinery, New York, NY, USA, Article 580, 1–18. https://doi.org/10.1145/3706598.3713370
+
+Dan-Adrian German, Christina Snyder, and John M. Phillips. 2026. Quantum Computing for First-Time Learners. ACM Inroads 16, 4 (December 2025), 32–41. https://doi.org/10.1145/3774781
+
+Yuechen Li, Kai-Yuan Cai, and Beibei Yin. 2026. Preparation and Utilization of Mixed States for Testing Quantum Programs—RCR Report. ACM Trans. Softw. Eng. Methodol. 35, 8, Article 256 (August 2026), 11 pages. https://doi.org/10.1145/3786776
+
+Avner Bensoussan, Gunel Jahangirova, and Mohammad Reza Mousavi. 2026. A Taxonomy of Real Faults for Hybrid Quantum-Classical Software Architectures. ACM Trans. Softw. Eng. Methodol. 35, 9, Article 291 (September 2026), 30 pages. https://doi.org/10.1145/3788677
+
+Aleksandra Świerkowska, Jannik Pflieger, Emmanouil Giortamis, and Pramod Bhatotia. 2026. ECCentric: An Empirical Analysis of Quantum Error Correction Codes. Proc. ACM Meas. Anal. Comput. Syst. 10, 2, Article 37 (June 2026), 33 pages. https://doi.org/10.1145/3805635
+
+Felix Gemeinhardt, Antonio Garmendia, Manuel Wimmer, and Robert Wille. 2024. A Model-Driven Framework for Composition-Based Quantum Circuit Design. ACM Transactions on Quantum Computing 5, 4, Article 23 (December 2024), 36 pages. https://doi.org/10.1145/3688856
+
+Juan Manuel Murillo, Jose Garcia-Alonso, Enrique Moguel, Johanna Barzen, Frank Leymann, Shaukat Ali, Tao Yue, Paolo Arcaini, Ricardo Pérez-Castillo, Ignacio García-Rodríguez de Guzmán, Mario Piattini, Antonio Ruiz-Cortés, Antonio Brogi, Jianjun Zhao, Andriy Miranskyy, and Manuel Wimmer. 2025. Quantum Software Engineering: Roadmap and Challenges Ahead. ACM Trans. Softw. Eng. Methodol. 34, 5, Article 154 (June 2025), 48 pages. https://doi.org/10.1145/3712002
+
+Siddharth Dangwal, Suhas Vittal, Lennart Maximilian Seifert, Frederic T. Chong, and Gokul Subramanian Ravi. 2025. Variational Quantum Algorithms in the era of Early Fault Tolerance. In Proceedings of the 52nd Annual International Symposium on Computer Architecture (ISCA '25). Association for Computing Machinery, New York, NY, USA, 1417–1431. https://doi.org/10.1145/3695053.3731112
+
+Omar Costa Hamido, Giovanni Amedeo Cirillo, and Edoardo Giusto. 2020. Quantum synth: a quantum-computing-based synthesizer. In Proceedings of the 15th International Audio Mostly Conference (AM '20). Association for Computing Machinery, New York, NY, USA, 265–268. https://doi.org/10.1145/3411109.3411135
+
+Thien Nguyen, Dmitry Lyakh, Eugene Dumitrescu, David Clark, Jeff Larkin, and Alexander McCaskey. 2022. Tensor Network Quantum Virtual Machine for Simulating Quantum Circuits at Exascale. ACM Transactions on Quantum Computing 4, 1, Article 6 (March 2023), 21 pages. https://doi.org/10.1145/3547334
+
+Junpyo Kim, Jungmin Cho, Hyeonseong Jeong, Dongmoon Min, Junhyuk Choi, Juwon Hong, and Jangwoo Kim. 2025. LANCER: Low-Overhead, Accurate, and Non-Destructive Calibration for Real-World Fault-Tolerant Quantum Applications. In Proceedings of the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO '25). Association for Computing Machinery, New York, NY, USA, 547–563. https://doi.org/10.1145/3725843.3756026
+
+Xiang Fang, Keyi Yin, Yuchen Zhu, Jixuan Ruan, Dean Tullsen, Zhiding Liang, Andrew Sornborger, Ang Li, Travis Humble, Yufei Ding, and Yunong Shi. 2025. CaliQEC: In-situ Qubit Calibration for Surface Code Quantum Error Correction. In Proceedings of the 52nd Annual International Symposium on Computer Architecture (ISCA '25). Association for Computing Machinery, New York, NY, USA, 1402–1416. https://doi.org/10.1145/3695053.3731042
+
+Mekena Metcalf, Pablo Andrés-Martínez, and Nathan Fitzpatrick. 2024. Realizing Quantum Kernel Models at Scale with Matrix Product State Simulation. In Proceedings of the International Conference for High Performance Computing, Networking, Storage, and Analysis (SC '24). IEEE Press, Article 80, 1–20. https://doi.org/10.1109/SC41406.2024.00086
+
+Sayam Sethi and Jonathan Mark Baker. 2025. RESCQ: Realtime Scheduling for Continuous Angle Quantum Error Correction Architectures. In Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS '25). Association for Computing Machinery, New York, NY, USA, 1028–1043. https://doi.org/10.1145/3676641.3716018
+
+Gokul Subramanian Ravi, Jonathan M. Baker, Arash Fayyazi, Sophia Fuhui Lin, Ali Javadi-Abhari, Massoud Pedram, and Frederic T. Chong. 2023. Better Than Worst-Case Decoding for Quantum Error Correction. In Proceedings of the 28th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 2 (ASPLOS 2023). Association for Computing Machinery, New York, NY, USA, 88–102. https://doi.org/10.1145/3575693.3575733
+
+Liyi Li, Finn Voichick, Kesha Hietala, Yuxiang Peng, Xiaodi Wu, and Michael Hicks. 2022. Verified compilation of Quantum oracles. Proc. ACM Program. Lang. 6, OOPSLA2, Article 146 (October 2022), 27 pages. https://doi.org/10.1145/3563309
+
+Daniel Fortunato, José Campos, and Rui Abreu. 2022. QMutPy: a mutation testing tool for Quantum algorithms and applications in Qiskit. In Proceedings of the 31st ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2022). Association for Computing Machinery, New York, NY, USA, 797–800. https://doi.org/10.1145/3533767.3543296
+
+Maxime Buser, Rafael Dowsley, Muhammed Esgin, Clémentine Gritti, Shabnam Kasra Kermanshahi, Veronika Kuchta, Jason Legrow, Joseph Liu, Raphaël Phan, Amin Sakzad, Ron Steinfeld, and Jiangshan Yu. 2023. A Survey on Exotic Signatures for Post-quantum Blockchain: Challenges and Research Directions. ACM Comput. Surv. 55, 12, Article 251 (December 2023), 32 pages. https://doi.org/10.1145/3572771
+
+Ian Arawjo, Anthony DeArmas, Michael Roberts, Shrutarshi Basu, and Tapan Parikh. 2022. Notational Programming for Notebook Environments: A Case Study with Quantum Circuits. In Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology (UIST '22). Association for Computing Machinery, New York, NY, USA, Article 62, 1–20. https://doi.org/10.1145/3526113.3545619
+
+Farhan Feroz and Dr. A. B. M. Alim Al Islam. 2020. Scaling Up Bit-Flip Quantum Error Correction. In Proceedings of the 7th International Conference on Networking, Systems and Security (NSysS '20). Association for Computing Machinery, New York, NY, USA, 100–106. https://doi.org/10.1145/3428363.3428372
+
+Sandhya Koteshwara, Manoj Kumar, and Pratap Pattnaik. 2021. Analysis and Hardware Optimization of Lattice Post-Quantum Cryptography Workloads. In Proceedings of the 9th International Workshop on Hardware and Architectural Support for Security and Privacy (HASP '20). Association for Computing Machinery, New York, NY, USA, Article 2, 1–9. https://doi.org/10.1145/3458903.3458905
+
+Anderson Avila, Adriano Maron, Renata Reiser, Mauricio Pilla, and Adenauer Yamin. 2014. GPU-aware distributed quantum simulation. In Proceedings of the 29th Annual ACM Symposium on Applied Computing (SAC '14). Association for Computing Machinery, New York, NY, USA, 860–865. https://doi.org/10.1145/2554850.2554892
+
+Adriano Maron, Renata Reiser, and Maurício Pilla. 2013. High-performance quantum computing simulation for the quantum geometric machine model. In Proceedings of the 13th IEEE/ACM International Symposium on Cluster, Cloud, and Grid Computing (CCGRID '13). IEEE Press, 474–481. https://doi.org/10.1109/ccgrid.2013.50
+
+Benoît Valiron, Neil J. Ross, Peter Selinger, D. Scott Alexander, and Jonathan M. Smith. 2015. Programming the quantum future. Commun. ACM 58, 8 (August 2015), 52–61. https://doi.org/10.1145/2699415
+
+Zahra Ashktorab, Justin D. Weisz, and Maryam Ashoori. 2019. Thinking Too Classically: Research Topics in Human-Quantum Computer Interaction. In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems (CHI '19). Association for Computing Machinery, New York, NY, USA, Paper 256, 1–12. https://doi.org/10.1145/3290605.3300486
+
+Pengzhan Zhao, Jianjun Zhao, Zhongtao Miao, and Shuhan Lan. 2022. Bugs4Q: a benchmark of real bugs for quantum programs. In Proceedings of the 36th IEEE/ACM International Conference on Automated Software Engineering (ASE '21). IEEE Press, 1373–1376. https://doi.org/10.1109/ase51524.2021.9678908
+
+Fang Peng, Meng-Shiou Wu, Masha Sosonkina, Theresa Windus, Jonathan Bentz, Mark Gordon, Joseph Kenny, and Curtis Janssen. 2007. Tackling component interoperability in quantum chemistry software. In Proceedings of the 2007 symposium on Component and framework technology in high-performance and scientific computing (CompFrame '07). Association for Computing Machinery, New York, NY, USA, 101–110. https://doi.org/10.1145/1297385.1297403
+
+Kareem S. Aggour, Renee Guhde, Melvin K. Simmons, and Michael J. Simon. 2003. Simulation and verification II: simulating quantum computing: quantum express. In Proceedings of the 35th conference on Winter simulation: driving innovation (WSC '03). Winter Simulation Conference, 932–940.
+

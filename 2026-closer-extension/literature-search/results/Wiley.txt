@@ -1,0 +1,275 @@
+
+TY  - JOUR
+AU  - de Avila, Anderson B.
+AU  - Reiser, Renata H. S.
+AU  - Pilla, Mauricio L.
+C7  - e3961
+C8  - cpe.3961
+TI  - Quantum computing simulation through reduction and decomposition optimizations with a case study of Shor's algorithm
+JO  - Concurrency and Computation: Practice and Experience
+JA  - Concurrency Computat.: Pract. Exper.
+VL  - 29
+IS  - 22
+SN  - 1532-0626
+UR  - https://doi.org/10.1002/cpe.3961
+DO  - https://doi.org/10.1002/cpe.3961
+SP  - e3961
+KW  - quantum computing simulation
+KW  - parallel processing
+KW  - GPU
+KW  - Shor's algorithm
+PY  - 2017
+AB  - Summary Because of the expansion of transformations and read/write memory states by tensor products in multidimensional quantum applications, the exponential increase in temporal and spatial complexities constitutes one of the main challenges for quantum computing simulations. Simulation of these systems is very relevant to develop and test new quantum algorithms. In order to overcome the increase in simulation complexity, this work presents reduction and decomposition optimizations for the Distributed Geometric Machine environment. By exploring properties as the sparsity of the Identity operator and partiality of dense unitary transformations, better storage and distribution of quantum information are achieved. The main improvements are reached by decreasing replication and void elements inherited from quantum operators. In the evaluation of this proposal, Hadamard transformations from 21 to 28 qubits and Quantum Fourier Transforms from 26 to 28 qubits were simulated over CPU, sequentially and in parallel, and in graphics processing unit, showing reduced temporal complexity and, consequently, shorter simulation time. Moreover, evaluations of the Shor's algorithm considering 2n + 3 qubits in the order-finding quantum algorithm were simulated up to 25 qubits. When comparing our implementations running on the same hardware with language-integrated quantum operation, academic release version, our new simulator was faster and allowed for the simulation of more qubits. Copyright ? 2016 John Wiley & Sons, Ltd.
+ER  - 
+
+C7  - pp. 227-261
+TI  - Quantum Error Correction
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/9781119750758.ch10
+DO  - https://doi.org/10.1002/9781119750758.ch10
+SP  - 227-261
+KW  - error correction codes
+KW  - fault-tolerant quantum computing
+KW  - leakage errors
+KW  - Quantum Error Correction
+KW  - stabilizers
+KW  - threshold theorem
+PY  - 2017
+AB  - In this chapter, the authors discuss how qubit errors can be detected and corrected, leading to the development of fault-tolerant quantum computing. Error correction codes are used extensively in the classical computing realm, particularly for communicating over noisy channels or dealing with leakage errors in memory. Quantum Error Correction (QEC) codes build on these concepts, but additional features are required to deal with the nature of quantum information and errors. Many QEC codes can be conveniently and compactly described through the use of stabilizers. This description allows codes to be analyzed and developed in a more formal and systematic way. The authors introduce the stabilizer approach and describe additional QEC codes. They describe what is known as the threshold theorem, which claims that arbitrarily accurate quantum computing can be performed, provided that the error per operation is below a threshold value.
+ER  - 
+
+TY  - JOUR
+AU  - Bhatta, Sanjeev
+AU  - Dang, Ji
+TI  - Quantum-enhanced machine learning technique for rapid post-earthquake assessment of building safety
+JO  - Computer-Aided Civil and Infrastructure Engineering
+JA  - Comput Aided Civ Inf.
+VL  - 39
+IS  - 21
+SN  - 9781119750727
+UR  - https://doi.org/10.1111/mice.13291
+DO  - https://doi.org/10.1111/mice.13291
+SP  - 3188
+EP  - 3205
+PY  - 2024
+AB  - Abstract Fast, accurate damage assessment of numerous buildings for large areas is vital for saving lives, enhancing decision-making, and expediting recovery, thereby increasing urban resilience. The traditional methods, relying on expert mobilization, are slow and unsafe. Recent advances in machine learning (ML) have improved assessments; however, quantum-enhanced ML (QML), a rapidly advancing field, offers greater advantages over classical ML (CML) for large-scale data, enhancing the speed and accuracy of damage assessments. This study explores the viability of leveraging QML to evaluate the safety of reinforced concrete buildings after earthquakes, focusing on classification accuracy only. A QML algorithm is trained using simulation datasets and tested on real-world damaged datasets, with its performance compared to various CML algorithms. The classification results demonstrate the potential of QML to revolutionize seismic damage assessments, offering a promising direction for future research and practical applications.
+ER  - 
+
+TY  - JOUR
+AU  - Harrison, Robert W.
+TI  - Integrating quantum and molecular mechanics
+JO  - Journal of Computational Chemistry
+JA  - J. Comput. Chem.
+VL  - 20
+IS  - 15
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/(SICI)1096-987X(19991130)20:15<1618::AID-JCC3>3.0.CO;2-V
+DO  - https://doi.org/10.1002/(SICI)1096-987X(19991130)20:15<1618::AID-JCC3>3.0.CO;2-V
+SP  - 1618
+EP  - 1633
+KW  - quantum mechanics
+KW  - molecular mechanics
+KW  - trace theorem
+KW  - linear algebra
+PY  - 1999
+AB  - Abstract A computer algorithm is developed for integrating density functional quantum mechanics into a molecular mechanics program. The computationally infeasible aspects of the standard LCAO-MO approach (the iterative calculation of eigenvectors and the requirement of orthogonal expansions for the orbitals) are replaced with an efficient use of optimization via the trace theorem of linear algebra. The construction of a basis is also described for expanding the electron density that transforms with the molecular geometry. The combination of the trace method and the basis allow the solution for one configuration of atoms and electrons to be tracked over a wide range of internal conformations. The approach is readily adaptable to being used in the context of an imposed classical field that allows it to be used on part of a macromolecular complex. The initial implementation in the program AMMP is described.??1999 John Wiley & Sons, Inc.?J Comput Chem 20: 1618?1633, 1999
+ER  - 
+
+TY  - JOUR
+AU  - Hayek, Robert J.
+AU  - Chung, Joaquin
+AU  - Kettimuthu, Rajkumar
+C7  - e00808
+TI  - A Review of Software for Designing and Operating Quantum Networks
+JO  - Advanced Quantum Technologies
+JA  - Adv Quantum Technol.
+VL  - 9
+IS  - 2
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/qute.202500808
+DO  - https://doi.org/10.1002/qute.202500808
+SP  - e00808
+KW  - network design
+KW  - protocols
+KW  - quantum networks
+KW  - simulation
+KW  - software design
+PY  - 2026
+AB  - ABSTRACT Quantum networks development is crucial to realizing a production-grade network that can support distributed sensing, secure communication, and utility-scale quantum computation. However, the transition from laboratory demonstration to deployable networks requires software implementations of architectures and protocols tailored to the unique constraints of quantum systems. This paper reviews the current state of software implementations for quantum networks, organized around a three-plane abstraction of infrastructure, logical, and control/service planes. We cover software for both designing quantum network protocols (e.g., SeQUeNCe, QuISP, and NetSquid) and operating testbeds, with a focus on essential control/service plane functions such as entanglement, topology, and resource management, in a proposed taxonomy. Our review highlights a persistent gap between theoretical architecture and protocol proposals and their realization in simulators or testbeds, particularly in dynamic topology and network management. We conclude by outlining open challenges and proposing a roadmap for developing scalable software architectures to enable hybrid, large-scale quantum networks.
+ER  - 
+
+TY  - JOUR
+AU  - Sharma, Mohit Kr
+AU  - Nene, Manisha J
+C7  - e102
+TI  - Two-factor authentication using biometric based quantum operations
+JO  - SECURITY AND PRIVACY
+JA  - Security and Privacy
+VL  - 3
+IS  - 3
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/spy2.102
+DO  - https://doi.org/10.1002/spy2.102
+SP  - e102
+KW  - biometrics
+KW  - one time password
+KW  - quantum computing
+KW  - quantum cryptography
+KW  - quantum entanglement
+KW  - quantum OTP
+KW  - two factor authentication
+PY  - 2020
+AB  - Abstract Two-way authentication methods are utilized in every online user authentication transactions. Use of one time passwords (OTP) have proved to be more secure method, than one factor authentication when the two authentication schemes are carried out on different media. However, current use of OTP restricts authentication to the device itself rather than the user. The fraud cases with OTP based transactions have also increased due to growth of technology. Hence, there is a requirement of enhancing security of OTP based transactions. The study in this paper anchors on mathematically proven properties of quantum cryptography and utilizes the quantum entanglement property to generate quantum OTP (QOTP) for authenticating the user based on its biometrics. The proposed method takes into consideration various quantum computing capabilities of user, thus paving path for gradual upgradation of infrastructure. The work in the paper gives the outline of infrastructure required for implementing the proposed model and concludes by comparing security analysis of existing and proposed model against man-in-the-middle attack (MITM) and user end vulnerabilities to bring forth the importance of QOTP. The practical implementation of the proposed model is envisaged as future research work due to evolving nature of quantum experiments.
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Hao
+AU  - Li, Yu
+AU  - Wang, Li-Ping
+C7  - 9257443
+TI  - Post-Quantum Secure Password-Authenticated Key Exchange Based on Ouroboros
+JO  - Security and Communication Networks
+JA  - Security Comm Networks
+VL  - 2022
+IS  - 1
+SN  - 9781119750727
+UR  - https://doi.org/10.1155/2022/9257443
+DO  - https://doi.org/10.1155/2022/9257443
+SP  - 9257443
+PY  - 2022
+AB  - Password-authenticated key exchange (PAKE) protocols play an important role in cryptography. Most of PAKEs are based on the Diffie?Hellman key exchange protocols or RSA encryption schemes, but their security is threatened by quantum computers. In this study, we propose the first code-based PAKE protocol based on Ouroboros, which is a code-based key exchange protocol. Our scheme enjoys high efficiency and provides mutual explicit authentication, with a security reduction to decoding random quasi-cyclic codes in the random oracle model.
+ER  - 
+
+TY  - JOUR
+AU  - Khan, Angshuman
+AU  - Arya, Rajeev
+C7  - e6910
+TI  - Efficient design of dual-mode nano counter: An approach using quantum dot cellular automata
+JO  - Concurrency and Computation: Practice and Experience
+JA  - Concurrency Computat Pract Exper
+VL  - 34
+IS  - 13
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/cpe.6910
+DO  - https://doi.org/10.1002/cpe.6910
+SP  - e6910
+KW  - counter
+KW  - QCA circuits
+KW  - QCADesigner
+KW  - ring counter
+KW  - twisted-ring counter
+PY  - 2022
+AB  - Abstract Quantum dot Cellular Automata (QCA) is a promising paradigm after CMOS technology due to low power consumption and small area requirements. As the counter is the most important and fundamental component of the QCA sequential logic family, therefore current effort has been made to design and analysis a dual-mode counter. The reported dual-mode nano counter can be operated as a Ring counter (R-counter) as well as it can be operated as a Twisted-ring counter (T-counter). To achieve this, two inverters, four majority voters, and four D flip-flops have been fully utilized. The main advantage of this design is that a single nano-counter circuit can perform both tasks of R-counter and T-counter, which therefore eliminates the design constraint of double QCA layouts. In addition to that, the proposed 4-bit QCA layout is easily expandable to n-bit as per needs. With compared to the best-reported design, the proposed dual-mode counter has 75% and 29% less delay and cell count respectively. The area-delay cost, QCA-specific cost, and energy-delay cost of the proposed circuit are approximately 13 times, 228 times, and 61 times superior to the previously reported best design. The designs were verified using the popular QCA layout design software QCADesigner 2.0.3. Simultaneously, two energy estimate tools, QCAPro and QCADesigner-E (QDE), were utilized to investigate the circuits' energy dissipation.
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Guixiang
+AU  - Xiao, Heming
+AU  - Ju, Xuehai
+AU  - Gong, Xuedong
+TI  - Calculation of Detonation Velocity, Pressure, and Electric Sensitivity of Nitro Arenes Based on Quantum Chemistry
+JO  - Propellants, Explosives, Pyrotechnics
+JA  - Propellants, Explosives, Pyrotechnics
+VL  - 31
+IS  - 5
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/prep.200600049
+DO  - https://doi.org/10.1002/prep.200600049
+SP  - 361
+EP  - 368
+KW  - Nitro Arenes
+KW  - Density Functional Theory
+KW  - Detonation Velocity and Pressure
+KW  - Electric Sensitivity
+PY  - 2006
+AB  - Abstract The DFT-B3LYP method, with basis set 6-31G*, is employed to optimize molecular geometries and electronic structures of thirty-nine nitro arenes. The averaged molar volume (V) and theoretical density (?) are estimated using the Monte-Carlo method, based on 0.001 electrons/bohr3 density space and a self-compiled program. The detonation velocity (D) and pressure (P) of the explosives are estimated by using the Kamlet?Jacbos equation on the basis of the theoretical density and heat of formation (?fH), which is calculated using the PM3 method. The reliability of this theoretical method and results are tested by comparing the theoretical values of ? and D with the experimental or referenced values. The theoretical values of D and P are correlated with the experimental values of electric sensitivity (EES). It is found that, for the nitro arenes, there is a linear relationship between the square of detonation velocity (D2) or detonation pressure (P) and electric sensitivity (EES), which suggests that such a theoretical approach can be used to predict or judge the magnitude of EES, which is difficult to measure in the molecular design of energetic materials. In addition, we have discussed the influence of the substituted groups and the parameters of the electronic structure on density, detonation velocity, pressure, and electric sensitivity, and have shown that the substituted groups have the effect of activity or insensitivity, and that the influence of Q-NO2 and ELUMO is important.
+ER  - 
+
+TY  - JOUR
+AU  - Rajni
+AU  - Chinmay
+AU  - Kaur, Prabhjot
+AU  - Raghav, Neera
+AU  - Lata, Sneh
+AU  - Bendi, Anjaneyulu
+C7  - e02085
+TI  - Green Catalysis for Dihydropyrimidinone Synthesis Using Copper-Doped Carbon Quantum Dots: Computational and Experimental Pepsin Inhibition Studies
+JO  - ChemistrySelect
+JA  - ChemistrySelect
+VL  - 10
+IS  - 27
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/slct.202502085
+DO  - https://doi.org/10.1002/slct.202502085
+SP  - e02085
+KW  - Cu-CQDs
+KW  - DFT and docking
+KW  - Dihydropyrimidinones (DHPM)
+KW  - Green catalysis
+KW  - Pepsin inhibitors
+PY  - 2025
+AB  - Abstract The current work provides a novel green method for creating dihydropyrimidinone (DHPM) scaffolds utilizing copper-doped carbon quantum dots (Cu-CQDs) as an environment-friendly and effective heterogeneous catalyst in the search for a green and sustainable catalytic approach. In accordance with green chemistry principles, Cu-CQDs catalytic effectiveness was proven in the Biginelli reaction, producing DHPM derivatives in mild, solvent-free conditions. Additionally, using in silico DFT and molecular docking studies, the produced DHPM compounds were assessed first time for their ability to block the pepsin enzyme, demonstrating robust binding interactions inside the active site of the enzyme. Based on the promising docking results, all the DHPM derivatives were subjected to in vitro enzymatic assay, confirming their potential as effective pepsin inhibitors with inhibition ranging from 1.99 ± 0.9 M to 8.98 ± 1.9 M at a concentration of 10?6 M. The obtained IC50 value of 1.99 ± 0.9 ? 10?6 M indicated that the compound RJ10 was the best inhibitor. Cu-CQDs catalyzed DHPMs emerged as a novel class of pepsin inhibitors with potential applications in medicinal chemistry is highlighted by the combined computational and experimental insights. This study provides the pathway for further developments of DHPM derivatives as digestive enzyme inhibitors.
+ER  - 
+
+TY  - JOUR
+AU  - Miriyala, Sapthagiri
+AU  - Chirra, Venkata Ramireddy
+C7  - e70310
+TI  - From Quantum Algorithm Primitives to Design Patterns: A Unified Framework for NISQ and Fault-Tolerant Regimes
+JO  - Advanced Quantum Technologies
+JA  - Adv Quantum Technol.
+VL  - 9
+IS  - 6
+SN  - 9781119750727
+UR  - https://doi.org/10.1002/qute.70310
+DO  - https://doi.org/10.1002/qute.70310
+SP  - e70310
+KW  - block-encoding
+KW  - design patterns
+KW  - fault-tolerant quantum computing
+KW  - NISQ
+KW  - quantum error correction
+KW  - quantum machine learning
+KW  - quantum singular value transformation
+KW  - variational quantum algorithms
+PY  - 2026
+AB  - ABSTRACT Existing surveys of quantum algorithms largely treat noisy intermediate-scale quantum (nisq) heuristics and fault-tolerant (ft) protocols in isolation. This review bridges that divide through a primitives-to-patterns framework, decomposing modern quantum algorithms into seven reusable building blocks, namely block-encodings, quantum signal processing (qsp), quantum singular value transformation (qsvt), amplitude amplification, quantum walks, shadow tomography, and variational ansatz circuits, from which eight recurring design patterns are extracted. The framework supplies: (i) lifecycle mappings from problem formulations through nisq-feasible heuristics to asymptotically optimal ft algorithms, with particular scrutiny of the nascent early fault-tolerant regime; (ii) multi-dimensional algorithm comparisons by T-count, circuit depth, qubit overhead, and classical co-processing cost under explicit error-correction assumptions; (iii) decision guidelines linking problem characteristics to algorithm families alongside regime-dependent caveats; (iv) a consolidated treatment of trainability barriers, classical simulability bounds, shadow-based certification, and error-mitigation strategies; and (v) an evidence-grounded appraisal of recent ?Willow era? benchmarks redefining verifiable quantum utility. Validation against end-to-end resource estimates for quantum chemistry, combinatorial optimization, machine learning, and differential-equation solvers exposes boundary cases and failure modes. A research roadmap highlights under-explored primitive, problem, and hardware combinations alongside open questions that remain beyond the framework's current reach.
+ER  - 
+
+C7  - pp. 3-20
+TI  - Introduction
+SN  - 9781394331932
+UR  - https://doi.org/10.1002/9781394331963.ch01
+DO  - https://doi.org/10.1002/9781394331963.ch01
+SP  - 3-20
+KW  - Quantum error correction
+KW  - quantum decoherence
+KW  - stabilizer codes
+KW  - topological codes
+KW  - quantum convolutional codes
+KW  - quantum LDPC codes
+KW  - quantum turbo codes
+KW  - entanglement-assisted quantum codes
+KW  - fault-tolerant quantum gates
+PY  - 2026
+AB  - The motivation of quantum error correction codes (QECCs) is that of mitigating quantum decoherence. The chapter outlines the historical evolution of QECCs, beginning with Shor's 9-qubit code and progressing through Steane's and Laflamme's constructions. It introduces key families of quantum codes, including quantum stabilizer codes, quantum topological error correction codes, quantum convolutional codes, quantum low-density parity check codes, quantum turbo codes, and entanglement-assisted quantum error correction codes. The concept of protecting quantum gates is also touched upon, emphasizing the need for fault-tolerant architectures. The chapter concludes with an outline of the book's structure, which gradually evolves from classical coding foundations to advanced quantum code designs.
+ER  - 
+
+AU  - Revathy, J. Shanthalakshmi
+AU  - Mangaiyarkkarasi, J.
+C7  - pp. 187-215
+TI  - Machine Learning–Based Communication and Network Automation
+SN  - 9781394238088
+UR  - https://doi.org/10.1002/9781394238118.ch9
+DO  - https://doi.org/10.1002/9781394238118.ch9
+SP  - 187-215
+KW  - Machine learning
+KW  - communication systems
+KW  - network automation
+KW  - spectrum management
+KW  - ethical considerations
+KW  - edge computing
+KW  - interconnected systems
+PY  - 2026
+AB  - Summary Machine learning (ML) has become a disruptive force in network automation and communication in an era of rapid technological innovation. This chapter examines the various ways that machine learning has affected different fields, looking into methods including natural language processing, reinforcement learning, and neural networks. These approaches have transformed spectrum management, wireless channel modeling, interference mitigation, resource allocation, decision-making procedures, and interference reduction, which has improved connectivity and maximized the use of communication resources. The chapter also explores machine learning's application to network automation, where algorithms reduce manual involvement and minimize the possibility of human mistakes by streamlining operations like configuration management, problem detection, and network optimization. Despite these developments, algorithmic biases, data privacy issues, and ethical issues continue to be major obstacles to the implementation of ML-based systems. This has inspired discussions on methods to guarantee the impartial and responsible use of ML technology. The chapter explores the potential applications of ML in network automation and communication, with a view to integrating these technologies with upcoming innovations such as edge computing, 6G, and the Internet of Things (IoT). It is projected that this integration would create a highly flexible and effective network ecosystem, changing the way we interact and oversee networked devices and opening the door to a more intelligent and connected future.
+ER  - 

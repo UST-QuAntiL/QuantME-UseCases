@@ -1,0 +1,483 @@
+Michael Keyl,
+Fundamentals of quantum information theory,
+Physics Reports,
+Volume 369, Issue 5,
+2002,
+Pages 431-548,
+ISSN 0370-1573,
+https://doi.org/10.1016/S0370-1573(02)00266-1.
+(https://www.sciencedirect.com/science/article/pii/S0370157302002661)
+Abstract: In this paper we give a self-contained introduction to the conceptional and mathematical foundations of quantum information theory. In the first part we introduce the basic notions like entanglement, channels, teleportation, etc. and their mathematical description. The second part is focused on a presentation of the quantitative aspects of the theory. Topics discussed in this context include: entanglement measures, channel capacities, relations between both, additivity and continuity properties and asymptotic rates of quantum operations. Finally, we give an overview on some recent developments and open questions.
+
+Haryono Soeparno, Anzaludin Samsinga Perbangsa,
+Cloud Quantum Computing Concept and Development: A Systematic Literature Review,
+Procedia Computer Science,
+Volume 179,
+2021,
+Pages 944-954,
+ISSN 1877-0509,
+https://doi.org/10.1016/j.procs.2021.01.084.
+(https://www.sciencedirect.com/science/article/pii/S1877050921001150)
+Abstract: A cloud quantum computer is a quantum computer that can be accessed in a cloud environment through a network. Today, there are numbers of cloud quantum computing services that can be accessed by users. They are used to solve complex problems that require powerful computing. Different cloud quantum computing services deliver different architecture and performances. In our study, we conducted a research on some services to test and evaluate the performances of different cloud quantum computing services and make a comparison out of it. The test will be conducted using two different methods such as visual programming and qiskit. From the result, we can see that the amount of qubit per backend and shots per run pretty much affect the execution time of a cloud quantum computing. This test will give the users some insight and enables them to decide which cloud quantum computing services deliver better performance or faster execution time based on the specification each cloud quantum computer offers.
+Keywords: Cloud; Quantum Computing; Benchmarking; Comparison
+
+Wei Zhao, Guangyao Li, Peng Zhang, Fuqiang Wang, Xinchao Ruan, Jinjing Shi,
+Quantum secure direct communication in Internet of Vehicles,
+iScience,
+Volume 27, Issue 10,
+2024,
+110942,
+ISSN 2589-0042,
+https://doi.org/10.1016/j.isci.2024.110942.
+(https://www.sciencedirect.com/science/article/pii/S2589004224021679)
+Abstract: Summary
+The Internet of Vehicles (IoVs) is one of the most popular techniques among the applications of Internet of Things. The existing IoVs are mainly protected by public key cryptographic systems, which provide identity authentication and information security. Nevertheless, using the proposed Shor’s algorithm, the security of all classical cryptographic schemes will be exposed to future quantum computer technologies. Fortunately, based on the unconditional security property of quantum mechanics, direct communication protocols can resist quantum computer attacks and deliver secret messages directly without the requirement of pre-shared keys. For IoV networks, we present a continuous-variable quantum secure direct communication (CV-QSDC) protocol in which the orbital angular momentum (OAM) is used as the information carrier. For one thing, the field of continuous-variable quantum communication system is compatible with the standard telecommunication technology; for another, orbital angular momentum eigenstates for coding possess higher information capacity.
+Keywords: Quantum Physics; Applied Physics
+
+S. Sathiyamoorthi, Meganathan Chandrasekaran, K. Thiruppathi, P. Padmanathan, S. Subashchandrabose, S. Gomathi,
+Synthesis, characterization, quantum mechanical calculations and biomedical docking studies on curcumin analogs: 2, 6-(Difurfurylidene) cyclohexanone and 2, 6 – Bis (2,6-Dichloro Benzylidene) Cyclohexanone,
+Heliyon,
+Volume 10, Issue 19,
+2024,
+e38300,
+ISSN 2405-8440,
+https://doi.org/10.1016/j.heliyon.2024.e38300.
+(https://www.sciencedirect.com/science/article/pii/S2405844024143319)
+Abstract: The initiation of colorectal cancer is controlled by various factors, including random occurrences and genetic alterations affecting oncogenes and tumor suppressor genes.Curcumin, a significant compound extracted from turmeric, has attracted interest for its robust anticancer properties, particularly regarding its analogs, 2, 6-bisdifurfurylidene cyclohexanone (DFC) and 2, 6-bis (2, 6-dichlorobenzylidene) cyclohexanone (DCC), which were synthesized and assessed for their anticancer efficacy. A combination of spectroscopic techniques and molecular docking methods was utilized to comprehensively evaluate the interaction behaviors of DFC and DCC. The application of density functional theory (DFT) using the B3LYP/6-311G (d, p) basis set facilitated the prediction of spectroscopic properties. The molecular docking investigations conducted using the Glide docking program from Schrodinger Maestro elucidated the interactions of these drugs at the molecular level. In vitro investigations were performed to evaluate the cytotoxic efficacy of the synthesized curcumin analogs. The determined IC50 values revealed that DFC displayed an IC50 of approximately 82 μM, and DCC exhibited a significantly lower IC50 of around 10 μM. This notable disparity highlights the potential of DFC and DCC as a more efficacious cytotoxic agent and further research be conducted on the produced chemicals in the future.
+Keywords: Colorectal cancer; Density functional theory; Molecular docking; HOMO-LUMO; Curcumin
+
+Kinjjal Pandey,  Sadanand, Pratap Kumar Dakua, Deepak Kumar Panda, Pravin Kumar Singh, B.K. Pandey,
+Investigation of suitable buffer layer for PbS-TBAI/PbS-EDT colloidal quantum dot solar cell using SCAPS-1D,
+Optik,
+Volume 298,
+2024,
+171593,
+ISSN 0030-4026,
+https://doi.org/10.1016/j.ijleo.2023.171593.
+(https://www.sciencedirect.com/science/article/pii/S0030402623010914)
+Abstract: Colloidal quantum dots (CQD) are emerging third-generation photovoltaic technologies because of their ability to link a wider range of the light spectrum compared to those of perovskite, crystalline, and copper indium gallium selenide (CIGS) solar cells. In this work, a Lead Sulphide (PbS) CQD solar cell architecture with Ag2S, CdS, ZnSe and ZnS buffer layer is presented. The device consisting of PbS-tetrabutyle ammonium iodide (PbS-TBAI) as an absorber layer, PbS-1,2-ethanedithiol (PbS-EDT) as a hole transport layer (HTL), TiO2 as an electron transport layer (ETL), and fluorine tin oxide (FTO) as an oxide layer. The electrical performances of the solar cells were simulated using SCAPS-1D while taking into account different buffer layers with increasing bandgap values. With ZnS acting as a buffer layer, the computational modelling and analysis of architectural PbS CQD solar cell result in an efficiency of 17.12%. Additionally, the parameters of the solar cell have been studied to be affected by the thickness and bandgap of the absorber and HTL layers, the effect of acceptor concentration with various buffer layers, the impact of temperature, the effect of HTL doping density, and the effect of absorber layer defect density. This study can serve as a guide for future PbS CQD solar cells.
+Keywords: SCAPS-1D; ZnS; Perovskite; CQD; Solar cell
+
+Ivan B. Djordjevic,
+Chapter 9 - Quantum low-density parity-check codes,
+Quantum Communication, Quantum Networks, and Quantum Sensing,
+Academic Press,
+2022,
+Pages 371-405,
+ISBN 9780128229422,
+https://doi.org/10.1016/B978-0-12-822942-2.00004-2.
+(https://www.sciencedirect.com/science/article/pii/B9780128229422000042)
+Abstract: This chapter is devoted to quantum low-density parity-check (LDPC) codes, which have many advantages over other classes of quantum codes thanks to the sparseness of their quantum-check matrices. Both semirandom and structured quantum LDPC codes are described. Key advantages of structured quantum LDPC codes over other codes include (i) a regular structure in corresponding parity-check (H-) matrices, leading to low-complexity encoders/decoders, and (ii) sparse H-matrices that require a small number of interactions per qubit to determine error location. The chapter begins by introducing classical LDPC codes, their design, and decoding algorithms. Further, the dual-containing quantum LDPC codes are described. The next section is devoted to entanglement-assisted quantum LDPC codes. Further, the probabilistic sum-product algorithm is described based on a quantum-check matrix instead of a classical parity-check matrix. Note that encoders for dual-containing and entanglement-assisted quantum LDPC codes can be implemented based on standard form or conjugation methods (described in Chapter 8). Since there is no difference in the encoder implementation of quantum LDPC codes compared with other classes of quantum block-codes described in Chapter 8, we omit a discussion on encoder implementation and concentrate instead on design and decoding algorithms for quantum LDPC codes. Quantum spatially coupled LDPC codes are briefly described in the last section.
+Keywords: Dual-containing quantum LDPC codes; Entanglement-assisted quantum LDPC codes; Iterative decoding of quantum LDPC codes; LDPC codes; Spatially coupled quantum LDPC codes
+
+Ivan B. Djordjevic,
+Chapter 10 - Quantum LDPC Codes,
+Quantum Information Processing, Quantum Computing, and Quantum Error Correction (Second Edition),
+Academic Press,
+2021,
+Pages 425-467,
+ISBN 9780128219829,
+https://doi.org/10.1016/B978-0-12-821982-9.00015-0.
+(https://www.sciencedirect.com/science/article/pii/B9780128219829000150)
+Abstract: This chapter is devoted to quantum low-density parity-check (LDPC) codes, which have many advantages compared to other classes of quantum codes, thanks to the sparseness of their quantum-check matrices. Both semirandom and structured quantum LDPC codes are described. Key advantages of structured quantum LDPC codes compared to other codes include: (1) regular structure in corresponding parity-check (H-) matrices leads to low complexity encoders/decoders, and (2) their sparse H-matrices require a small number of interactions per qubit to determine the error location. The chapter begins with the introduction of classical LDPC codes in Section 10.1, their design and decoding algorithms. Furthermore, dual-containing quantum LDPC codes are described in Section 10.2. The next section (Section 10.3) is devoted to entanglement-assisted quantum LDPC codes. Furthermore, in Section 10.4, the probabilistic sum-product algorithm based on the quantum-check matrix instead of the classical parity-check matrix is described. Notice that encoders for dual-containing and entanglement-assisted quantum LDPC codes can be implemented based on either the standard form method or the conjugation method (described in Chapter 9). Since there is no difference in encoder implementation of quantum LDPC codes compared to other classes of quantum block codes described in Chapter 9 we omit discussion on encoder implementation and concentrate instead on designing and decoding algorithms for quantum LDPC codes. Quantum spatially coupled LDPC codes are briefly introduced in Section 10.5.
+Keywords: Classical LDPC codes; Dual-containing quantum LDPC codes; Entanglement-assisted quantum LDPC codes; Iterative decoding of quantum LDPC codes; Spatially coupled quantum LDPC codes
+
+Svein Prydz,
+A scintillator-and-fiber-optics delay technique for addressed multichannel counting in dispersed fluxes of γ-quanta or energetic particles,
+The International Journal of Applied Radiation and Isotopes,
+Volume 21, Issue 9,
+1970,
+Pages 545-562,
+ISSN 0020-708X,
+https://doi.org/10.1016/0020-708X(70)90059-1.
+(https://www.sciencedirect.com/science/article/pii/0020708X70900591)
+Abstract: A new principle of multichannel detection is proposed and discussed. A greatly increased sensitivity seems to be obtainable for the large class of investigations where the intensity distribution in a dispersed flux of energetic particles or γ-quanta is to be measured. Principally, the improvement is that of counting simultaneously over a large part of the distribution as opposed to the normal scanning techniques where the signal results from detection through a slit of, say, only one hundredth of the total distribution at a time. This improvement is obtained with no corresponding increase in the total noise contribution. Some inherent restrictions seem to limit the proposed method to investigations of low-intensity sources (total count rate below 1 Mc/sec). These are, however, the cases for which improvements are required.
+Résumé
+On propose et discute un nouveau principe de détection à multicanaux. Il semble possible d'obtenir une sensibilité largement augmentéepour la grande classe de recherches où on doit mesurer la distribution d'intensité des particules énergiques ou de quanta γ dans un flux dispersé. En principe, l'amélioration est celle de compter simultanément sur une grande partie de la distribution, en place des méthodes normales de balayage où le signale vient de la détection à travers une fente de, disons, seulement la centième partie de la distribution totale à la fois. Cette amélioration est rendue sans augmentation proportionelle de la contribution totale de signale de base. Quelques limitations inhérentes semblent retenir la méthode qu'on propose à l'examen des sources de petite intensité (taux de compte total moins de 1 Mc/s). Cependant ces cas sont justement ceux pour lesquels on désire l'amélioration.
+Реферат
+Пpeдлaгaeтcя и oбcyждaeтcя нoвый пpинцип мнoгoкaнaльнoгo дeтeктиpoвaния. Moжнo пoлyчaть cильнo yвeличeннyю чyвcтвитeльнocть в цeлoм pядe иccлeдoвaний, пpи кoтopыч измepяeтcя pacпpeдeлeниe интeнcивнocти в pacceяннoм пoтoкe чacтиц бoльЩoй энepгии или γ-излyчeния. B ocнoвнoм, дocтижeниe зaключaeтcя в тoм, чтo cчeт мoжeт тpoизвoдитьcя oднoвpeмeннo пo бoльЩoй плoЩaди pacпeдeлeния интeнcивнocти, тoгдa кaк в oбычныч мeтoдaч cкaниpoвaния cигнaл пoлyчaeтcя в peзyльтaтe дeтeктиpoвaния чepeз щeль, дaющyю oднoвpeмeннo, пpимepнo, oднy coтyю вceгo pacпpeдeлeния. Этo yлyчщeниe, oднaкo, нe coпpoвoждaeтcя yвeличeниeм oбщeгo кoличecтвa пoмeч. Ho, пpиc yщиe этoмy мeтoдy oгpaничeния cвoдят кpyг иccиeдo вaний тoлькo дo мaлoинтeнcивныч иcтoчникoв (oбщaя cкopocть cчeтa нижe 1 мeгaкюpи/c eк.) B этич cлyчaяч, кoнo, тpeбyютc я дaльнeнeйшиe coвepшeнcтвoвaния.
+Zusammenfassung
+Ein neues Prinzip des Mehrkanalnachweises wird vorgeschlagen und besprochen. Eine viel höhere Empfindlichkeit scheint erreichbar zu sein für die grosse Gruppe von Untersuchgen, bei denen die Intensitätsverteilung in einem Streufluss von Energieteilchen oder Gammaquanten zu messen ist. Die grundsätzliche Verbesserung besteht darin, dass gleichzeitig über einen weiten Bereich der Verteilung hin gezählt wird, im Gegensatz zu den normalen Abtastarbeitsweisen, bei denen das Signal vom Nachweis durch einen Schlitz von etwa einem Hundertstel der gesamten Verteilung auf einmal herrührt. Diese Verbesserung ergibt sich ohne irgendwelche entsprechende Vergrösserung in der Gesamtrauschverteilung. Einige innere Beschränkungen scheinen das vorgeschlagene Verfahren auf Untersuchungen von Quellen niedriger Intensität zu begrenzen (Gesamtzählgeschwindigkeit under 1 Mc/s). Dies sind jedoch die Fälle, für die Verbesserungen gefordert werden.
+
+Umairah Abd Rani, Law Yong Ng, Yee Sern Ng, Ching Yin Ng, Ying Hui Ong, Ying Pei Lim,
+Photocatalytic degradation of methyl green dye by nitrogen-doped carbon quantum dots: Optimisation study by Taguchi approach,
+Materials Science and Engineering: B,
+Volume 283,
+2022,
+115820,
+ISSN 0921-5107,
+https://doi.org/10.1016/j.mseb.2022.115820.
+(https://www.sciencedirect.com/science/article/pii/S0921510722002148)
+Abstract: Empty fruit bunches (EFB) biomass can be a sustainable source for the fabrication of nitrogen-doped carbon quantum dots (NCQDs) through hydrothermal treatment. However, the performance and stability of NCQDs produced for methyl green (MG) photocatalysis are yet to be evaluated. This study discusses the photodegradation of MG using NCQDs produced from EFB through the Taguchi approach. At room temperature and an MG dye solution of pH 7, functionalised NCQDs performed as effective photocatalysts in degrading 99% of MG dye under UV-light irradiation (302 nm) within 20 min. NCQDs fabricated from EFB showed outstanding stability and reactivity after 12 months of storage duration. NCQDs could be reused in photocatalysis for at least five cycles while maintaining their photo-degradability of MG above 70%. NCQDs fabricated from EFB biomass show great potential in treating wastewater contaminated with organic dyes.
+Keywords: Nitrogen-doped carbon quantum dot; Photoluminescence; Photocatalyst; Organic dye; Taguchi approach
+
+Amir Mohammad Mozhdehi, Amir Hossein Sharifi, Ahmad Ganjali, Ali Morsali, Sepehr Sharifi, Farnaz Naghavi, Fatemeh F. Bamoharram, Mika Sillanpää,
+Perception of the reciprocal influences of the formed interactions and hydrogen bonds, and adsorption energies between zinc-titanate nanoparticles/nano-silica/Dawson heteropolyacid hybrid- water on the positive alternation trends of the strength and properties of ordinary and self-compacting concrete: A systematic study through the quantum mechanical theory and experimental engineering studies,
+Journal of Molecular Liquids,
+Volume 326,
+2021,
+115318,
+ISSN 0167-7322,
+https://doi.org/10.1016/j.molliq.2021.115318.
+(https://www.sciencedirect.com/science/article/pii/S0167732221000441)
+Abstract: It is a fact that utilizing additives is a effectual approach to create an ameliorated concrete, but researchers still have a long way to gain a deep insight of the manner of interior and surface interactions of this components at the molecular scale. The objective of this study is merging nano-silica/zinc-titanate nanoparticles(NZ), zinc-titanate nanoparticles/Dawson(DZ), nano-silica/Dawson(ND), and nano-silica/zinc-titanate nanoparticles/Dawson(NDZ) with ordinary and self-compacting concrete(SCC) to specify the surface and interface interactions, and hydrogen bonds as well as their influences on the mechanical properties of mentioned concretes. Through the quantum mechanical studies, the adsorption energies for optimized geometries of NZ, DZ, ND, and NDZ perused, and NDZ was determined as the most stable structure with more and stronger formed hydrogen and partially covalent bonds. From the value of absorption energies point of view, NZ, ND, and DZ functioned much weaker than what NDZ did, so NDZ has the most binding energy. Accordingly, the use of NDZ could make the system substantially stable and rose the amount of adsorption. In another track, ordinary concrete and SCC including the dosage of 1–5% of NZ, DZ, ND, and NDZ were tested for compressive, tensile and flexural strength. The percentage of water absorption after 0.5, 24 and 72 h and the rate of concrete creep strain after 50, 150 and 250 days were determined. The experimental studies reported an increase up to 34.6%, 10.1%, and 15.6%, respectively, for compressive, tensile and flexural strength of ordinary concrete. This optimum growth obtained for compressive, tensile and flexural strength of SCC as 35%, 14.9%, and 24.5%, respectively. These trends were in line with quantum mechanical studies, and the same sequence observed for adsorption energies. It is also clarified that this growth in strength could be considered as a function of the hydrogen bonds and other interactions on the surface of the additives. This area of research due to its interdisciplinary nature would own many potentials to be pioneering with creating an opening gateway to connect sciences and engineering like chemistry, material science, nanotechnology, and field of engineering to encourage a broad spectrum of contribution in the engineering sciences and applications.
+Keywords: Hydrogen bonding; Ordinary concrete/SCC strength; Quantum mechanical theory; Dawson heteropolyacid; Zinc-titanate nanoparticles; Adsorption energy
+
+Ivan Djordjevic,
+Chapter 10 - Quantum Low-Density Parity-Check Codes,
+Quantum Information Processing and Quantum Error Correction,
+Academic Press,
+2012,
+Pages 363-404,
+ISBN 9780123854919,
+https://doi.org/10.1016/B978-0-12-385491-9.00010-1.
+(https://www.sciencedirect.com/science/article/pii/B9780123854919000101)
+
+Sanjeev Bhatta, Ji Dang,
+Quantum‐enhanced machine learning technique for rapid post‐earthquake assessment of building safety,
+Computer-Aided Civil and Infrastructure Engineering,
+Volume 39, Issue 21,
+2024,
+Pages 3188-3205,
+ISSN 1093-9687,
+https://doi.org/10.1111/mice.13291.
+(https://www.sciencedirect.com/science/article/pii/S1093968726007218)
+Abstract: Fast, accurate damage assessment of numerous buildings for large areas is vital for saving lives, enhancing decision‐making, and expediting recovery, thereby increasing urban resilience. The traditional methods, relying on expert mobilization, are slow and unsafe. Recent advances in machine learning (ML) have improved assessments; however, quantum‐enhanced ML (QML), a rapidly advancing field, offers greater advantages over classical ML (CML) for large‐scale data, enhancing the speed and accuracy of damage assessments. This study explores the viability of leveraging QML to evaluate the safety of reinforced concrete buildings after earthquakes, focusing on classification accuracy only. A QML algorithm is trained using simulation datasets and tested on real‐world damaged datasets, with its performance compared to various CML algorithms. The classification results demonstrate the potential of QML to revolutionize seismic damage assessments, offering a promising direction for future research and practical applications.
+
+David W. Cohen,
+Quantum Theory,
+Editor(s): Robert A. Meyers,
+Encyclopedia of Physical Science and Technology (Third Edition),
+Academic Press,
+2003,
+Pages 441-463,
+ISBN 9780122274107,
+https://doi.org/10.1016/B0-12-227410-5/00628-1.
+(https://www.sciencedirect.com/science/article/pii/B0122274105006281)
+
+Perry Marshall,
+The role of quantum mechanics in cognition-based evolution,
+Progress in Biophysics and Molecular Biology,
+Volumes 180–181,
+2023,
+Pages 131-139,
+ISSN 0079-6107,
+https://doi.org/10.1016/j.pbiomolbio.2023.04.007.
+(https://www.sciencedirect.com/science/article/pii/S007961072300041X)
+Abstract: In 2021 I noted that in all information-based systems we understand, Cognition creates Code, which controls Chemical reactions. Known agents write software which controls hardware, and not the other way around. I proposed the same is true in all of biology. Though the textbook description of cause and effect in biology proposes the reverse, that Chemical reactions produce Code from which Cognition emerges, there are no examples in the literature demonstrating either step. A mathematical proof for the first step, cognition generating code, is based on Turing's halting problem. The second step, code controlling chemical reactions, is the role of the genetic code. Thus a central question in biology: What is the nature and source of cognition? In this paper I propose a relationship between biology and Quantum Mechanics (QM), hypothesizing that the same principle that enables an observer to collapse a wave function also grants biology its agency: the organism's ability to act on the world instead of merely being a passive recipient. Just as all living cells are cognitive (Shapiro 2021, 2007; McClintock 1984; Lyon 2015; Levin 2019; Pascal and Pross, 2022), I propose humans are quantum observers because we are made of cells and all cells are observers. This supports the century-old view that in QM, the observer does not merely record the event but plays a fundamental role in its outcome.The classical world is driven by laws, which are deductive; the quantum world is driven by choices, which are inductive. When the two are combined, they form the master feedback loop of perception and action for all biology. In this paper I apply basic definitions of induction, deduction and computation to known properties of QM to show that the organism altering itself (and its environment) is a whole shaping its parts. It is not merely parts comprising a whole. I propose that an observer collapsing the wave function is the physical mechanism for producing negentropy. The way forward in solving the information problem in biology is understanding the relationship between cognition and QM.
+
+Hoi-Kwong Lo,
+Quantum coding theorem for mixed states,
+Optics Communications,
+Volume 119, Issues 5–6,
+1995,
+Pages 552-556,
+ISSN 0030-4018,
+https://doi.org/10.1016/0030-4018(95)00406-X.
+(https://www.sciencedirect.com/science/article/pii/003040189500406X)
+Abstract: We prove a theorem for coding mixed-state quantum signals. For a class of coding schemes, the von Neumann entropy S of the density operator describing an ensemble of mixed quantum signal states is shown to be equal to the number of spin-12 systems necessary to represent the signal faithfully. This generalizes previous works on coding pure quantum signal states and is analogous to the Shannon's noiseless coding theorem of classical information theory. We also discuss an example of a more general class of coding schemes which beat the limit set by our theorem.
+
+M. Malar Wezhli, G. Srinivasan, S. Muthu, Rinnu Sara Saji,
+Spectroscopic theoretical studies and wave function analysis on 1-Phenyl sulfonyl Pyrrole with quantum chemical computation techniques,
+Materials Today: Proceedings,
+Volume 50, Part 7,
+2022,
+Pages 2826-2835,
+ISSN 2214-7853,
+https://doi.org/10.1016/j.matpr.2020.08.807.
+(https://www.sciencedirect.com/science/article/pii/S2214785320367754)
+Abstract: The present work investigates on structural and chemical studies on 1-Phenyl Sulfonyl Pyrrole(1PSP) using quantum computational methods. The revamped geometric structure and its parameters were obtained through density functional theory (DFT). The electronic absorption transitions were discussed with different solvents were carried out by TD-DFT (Time Dependent Density Functional Theory) method. The IR intensities and Raman activites are tabulated for vibrational wavenunbers and its corresponding PED (Potential Energy Distribution) assignments in percentage were obtained from VEDA4 software. The inter and intra molecular interactions, electrophilic, nucleophilic and chemical reactivity sites are identified by Molecular electrostatic Potential (MEP), HOMO-LUMO (Highest Occupied Molecular Orbital and Lowest Unoccupied Molecular Orbital) and GCRD (Global chemical reactivity descriptors). Mulliken atomic charges were discussed with Natural Bond Orbital (NBO) analysis. Thermodynamic property and Non-linear optical deportment of the title compound is also talked about. Besides the electron localization function map, the density of states are also mapped with Multiwfn software, a wavefunction analyzer.
+Keywords: DFT; FTIR; UV–Vis; NBO; ELF; Thermodynamic property
+
+Sakib M. Moinuddin, Md Ibrahim, Tanoy Sarkar, Md Shahadat Hossain, Melanie Rose, Fakhrul Ahsan,
+Protocol for quantum dot-based cell counting and immunostaining of pulmonary arterial cells from patients with pulmonary arterial hypertension,
+STAR Protocols,
+Volume 5, Issue 4,
+2024,
+103319,
+ISSN 2666-1667,
+https://doi.org/10.1016/j.xpro.2024.103319.
+(https://www.sciencedirect.com/science/article/pii/S2666166724004842)
+Abstract: Summary
+Currently, there is no protocol for growing and culturing primary pulmonary arterial cells (PACs) available from the Pulmonary Hypertension Breakthrough Initiative (PHBI). Here, we present a protocol for cultivating and maintaining three major PACs collected from patients with pulmonary arterial hypertension (PAH): endothelial (PAH-ECs), smooth muscle (PAH-SMCs), and adventitial cells (PAH-ADCs). We describe steps for obtaining PACs from PHBI, evaluating the growth of cells labeled with quantum dots (QDs), and staining endothelial cell (EC) markers for immunofluorescence imaging. For complete details on the use and execution of this protocol, please refer to Al-Hilal et al.1
+Keywords: Cell culture; Cell isolation; Microscopy; Molecular/Chemical Probes
+
+Xinlei Chen, Geng Chai, Lei Wang, Sijie Wang, Xiaojie Chen, Zhengwen Cao,
+Realization of High-Reliable Coherent-State Quantum Secure Communication,
+Research,
+Volume 9,
+2026,
+,
+ISSN 2639-5274,
+https://doi.org/10.34133/research.1290.
+(https://www.sciencedirect.com/science/article/pii/S2639527426000274)
+Abstract: Continuous-variable quantum secure communication encoded by Gaussian mapping offers high-capacity and high transmission rates. For the theoretically secure encryption scheme of a 1-time pad, a highly reliable coherent-state quantum secure communication system has been established, and its security has been quantitatively evaluated using Wyner’s wiretap channel theory. We also propose an information reconstruction scheme based on multidimensional rotation to extract secret messages at low-to-medium signal-to-noise ratios. Meanwhile, to address the unbalanced optical path, we design a self-balanced homodyne detector based on a programmable gain amplifier, achieving an electronic noise variance of 1.624×10−7 V2 and a bandwidth of 715 MHz. In 10-km optical fiber transmission, the system successfully achieved secure transmission of the dichroic image, processed 1,536 information blocks, each containing 210 continuous variables, with a block error rate of approximately 8.78×10−5, and ultimately achieved the secrecy capacity of 2.44×105 bits per second.
+Image 
+
+Shakeel Ahmad, Matloob Ahmad, Muhammad Khalid, Muhammad Shafiq, Muhammad Nadeem Arshad, Sadia Sultan, Abdullah M. Asiri, Ataualpa A.C. Braga, Khalid A. Alamry,
+Casting light on synthetic, SC-XRD and quantum mechanical studies for 2,1-benzothiazine based bis-adducts,
+Journal of Molecular Structure,
+Volume 1272,
+2023,
+134193,
+ISSN 0022-2860,
+https://doi.org/10.1016/j.molstruc.2022.134193.
+(https://www.sciencedirect.com/science/article/pii/S0022286022018440)
+Abstract: A series of new bis-adducts, based on 2,1-benzothiazine 2,2-dioxide heterocyclic ring system were prepared. The precursor compound, 1-benzyl-2,1-benzothiazin-4(3H)one 2,2-dioxide was synthesized from methyl anthranilate through multistep reaction. It was reacted with various substituted benzaldehydes in the presence of triethylamine to get the titled series of bis-adducts. Among the series, 1-benzyl-3-((1-benzyl-4‑hydroxy-2,2-dioxido-1H-benzo[c][1,2]thiazin-3-yl) (4‑chloro phenyl) methyl)-1H-benzo[c][1,2]thiazin-4-olate 2,2-dioxide 6a was obtained in crystalline form as triethylammonium salt and was studied by XRD analysis. The compound was crystalized with triclinic crystal system where the α, β and γ angles are 103.374(5)°, 100.646(5)° and 111.736(6)° respectively. The structure elucidation of the synthesized compounds was carried out by NMR and MS techniques. The compound 6a was selected as representative molecule among a series of bis-adducts to understand electronic properties and structural parameters. For this, various sorts of DFT based analyses such as natural bond orbital (NBO), frontier molecular orbital (FMO), global reactivity parameters (GRPs), natural population analysis (NPA) and molecular electrostatic potential (MEP) of 6a were procured at ωB97XD level along with 6–31G(d,p) basis set. NBO approach provided perceptions regarding the stability and charge migration of 6a. Furthermore, 4.837 eV band gap of HOMO/LUMO was determined and the GRPs were also accomplished with the aid of FMO energies. The findings of GRPs and NBO analyses described the chemical stability of 6a. Color plotting scheme of MEP surfaces directed towards reactive sited of 6a in terms of nucleophilicity and electrophilicity.
+Keywords: Active methylenes; 2,1-Benzothiazine; Bis-adducts; Crystal structure; DFT
+
+Jorge da Cruz Moschem, Bianca Carla Silva Campitelli de Barros, Solange Maria de Toledo Serrano, Alison Felipe Alencar Chaves,
+Decoding the Impact of Isolation Window Selection and QuantUMS Filtering in DIA-NN for DIA Quantification of Peptides and Proteins,
+Journal of Proteome Research,
+Volume 24, Issue 8,
+2025,
+Pages 3860-3873,
+ISSN 1535-3907,
+https://doi.org/10.1021/acs.jproteome.5c00009.
+(https://www.sciencedirect.com/science/article/pii/S1535390725002756)
+Abstract: Proteomic studies using data-independent acquisition (DIA) have gained momentum in all fields of biology. Search engines are evolving to keep up with the latest developments in instrument technology. DIA-NN is the most popular software for DIA analysis under an academic use license. The QuantUMS algorithm in DIA-NN improves quantification quality control by calculating three scores (protein group MaxLFQ quality, empirical quality, and quantity quality) that assess the agreement between MS1 and MS2 features. Here, we show that applying specific cutoffs to these scores can significantly impact the results. To enable you to make a more informed decision about what represents a reasonable trade-off (identification and quantification), we evaluated the impact of different combinations of the scores on data acquired using different isolation windows and a mixture of two species with a known ratio. To test consistency and reproducibility across the six different versions of DIA-NN, we compared them and found high reproducibility except for version 1.9. We show that filtering by QuantUMS scores removes proteins with low abundances and high coefficients of variation. Finally, we developed the QC4DIANN Shiny application in the R language for interactive quality control automation.
+
+Keywords: QuantUMS; DIA; isolation window; mass spectrometry; quantification
+
+Armond Duwell,
+Quantum information does not exist,
+Studies in History and Philosophy of Science Part B: Studies in History and Philosophy of Modern Physics,
+Volume 34, Issue 3,
+2003,
+Pages 479-499,
+ISSN 1355-2198,
+https://doi.org/10.1016/S1355-2198(03)00041-8.
+(https://www.sciencedirect.com/science/article/pii/S1355219803000418)
+Abstract: Some physicists seem to believe that quantum information theory requires a new concept of information (Jozsa, 1998, Quantum information and its properties. In: Hoi-Kwong Lo, S. Popescu, T. Spiller (Eds.), Introduction to Quantum Computation and Information, World Scientific, Singapore, (pp. 49–75); Deutsch & Hayden, 1999, Information flow in entangled quantum subsystems, preprint quant-ph/9906007). I will argue that no new concept is necessary. Shannon's concept of information is sufficient for quantum information theory. Properties that are cited to contrast quantum information and classical information (i.e., Shannon information) actually point to differences in our ability to manipulate, access, and transfer information depending on whether quantum systems, opposed to classical systems, are used in a communication system. I also demonstrate that conceptually puzzling phenomena in quantum information theory, such as dense coding, teleportation, and Schumacher coding, all of which are cited as evidence that a new concept of information is required, do not have to be regarded as such.
+Keywords: Quantum information; Josza; Shannon's concept of information; Dense coding; Quantum teleportation; Schumacher coding
+
+Idowu Paul Okuwobi, Jingyuan Liu, Olayinka Susan Raji, Funsho Olusola Abiodun,
+Quantum-inspired fuzzy fields for adaptive uncertainty modeling in heterogeneous real-world systems,
+Applied Soft Computing,
+Volume 198,
+2026,
+115244,
+ISSN 1568-4946,
+https://doi.org/10.1016/j.asoc.2026.115244.
+(https://www.sciencedirect.com/science/article/pii/S1568494626006927)
+Abstract: Contemporary fuzzy systems face a fundamental trilemma: they sacrifice scalability for interpretability, adaptability for stability, or uncertainty quantification for computational efficiency when processing high-dimensional, non-stationary data streams. Classical membership functions anchored to static [0,1] intervals and discrete rule bases cannot capture the fluid, entangled nature of real-world uncertainty. We resolve this trilemma through Quantum-Inspired Fuzzy Fields (QIFF), a theoretically grounded framework that reconstitutes fuzzy logic as a continuous quantum-probabilistic field theory. QIFF introduces four formally integrated innovations: (1) Quantum Superposition Membership (QSM) replaces parametric membership functions with evolving wavefunctionals Ψ(μ)∈H, enabling parameter-free representation of uncertainty through probability amplitude dynamics; (2) the Field-Based Inference Engine (FIE) eliminates combinatorial rule explosion by modeling decision boundaries as interference patterns within continuous scalar fields Φ:Rᵈ→R, achieving O(nlogn) inference complexity; (3) Entanglement-Based Uncertainty Management (EBUM) quantifies non-separable variable interdependencies via concurrence metrics derived from reduced density matrices ρAB, capturing emergent uncertainty beyond pairwise correlations; and (4) Self-Evolving Quantum Annealing Optimization (SEQAO) embeds adiabatic evolution within the inference loop, guaranteeing convergence to globally optimal field configurations under non-stationary data distributions. Evaluated across seven heterogeneous benchmarks (NYC Taxi: 1.46 M samples; MIMIC-III critical care; Climate Change Knowledge Portal) against ten state-of-the-art baselines, including ANFIS, Bayesian neural networks, and graph neural networks, QIFF demonstrates statistically significant gains: 38.7% higher F1-score in multi-class classification (p<10⁻⁵, Wilcoxon signed-rank), 59.3% faster convergence to ε−optimality, and 24.8% lower RMSE in chaotic time-series forecasting while maintaining full interpretability through field gradient visualization and entanglement entropy heatmaps. Ablation studies confirm the indispensability of all four components (Δ Accuracy ≥ 22.1% upon removal), and robustness tests establish stability under 40% missing data and 30 dB noise injection. QIFF establishes a new theoretical foundation for uncertainty-aware intelligence where representation, inference, and optimization co-evolve as coupled field dynamics, dissolving the historic trade-off between transparency and performance.
+Keywords: Quantum superposition membership (QSM); Field-based inference engine (FIE); Entanglement-based uncertainty management (EBUM); Large-scale data modeling; Real-time decision-making
+
+T. Siro, A. Harju,
+Exact diagonalization of quantum lattice models on coprocessors,
+Computer Physics Communications,
+Volume 207,
+2016,
+Pages 274-281,
+ISSN 0010-4655,
+https://doi.org/10.1016/j.cpc.2016.07.018.
+(https://www.sciencedirect.com/science/article/pii/S0010465516302065)
+Abstract: We implement the Lanczos algorithm on an Intel Xeon Phi coprocessor and compare its performance to a multi-core Intel Xeon CPU and an NVIDIA graphics processor. The Xeon and the Xeon Phi are parallelized with OpenMP and the graphics processor is programmed with CUDA. The performance is evaluated by measuring the execution time of a single step in the Lanczos algorithm. We study two quantum lattice models with different particle numbers, and conclude that for small systems, the multi-core CPU is the fastest platform, while for large systems, the graphics processor is the clear winner, reaching speedups of up to 7.6 compared to the CPU. The Xeon Phi outperforms the CPU with sufficiently large particle number, reaching a speedup of 2.5.
+Keywords: Tight binding; Hubbard model; Exact diagonalization; GPU; CUDA; MIC; Xeon Phi
+
+Fengwei Li, Yuting Liu, Ruiyuan Jiang,
+Quantum MDS codes induced by the projective linear transformation,
+Finite Fields and Their Applications,
+Volume 111,
+2026,
+102764,
+ISSN 1071-5797,
+https://doi.org/10.1016/j.ffa.2025.102764.
+(https://www.sciencedirect.com/science/article/pii/S1071579725001947)
+Abstract: Let Fq be the finite field with q elements, where q is a power of an odd prime p. In this paper, we provide a method to construct Hermitian self-orthogonal generalized Reed-Solomon (GRS) codes and extended GRS codes, which their support sets are roots of polynomials from affine and projective linear transformation over Fq2. Moreover, we construct three classes of quantum maximum distance separable (MDS) codes with minimum distances >q2+1. Some of these quantum MDS codes have not been obtained before, and in some cases, have larger minimum distances and higher efficiency than the well-known quantum MDS codes.
+Keywords: Quantum MDS code; GRS code; Extended GRS code; Hermitian self-orthogonal
+
+Eufrozina A. Hoffmann, Robert Rajkó, Zoltan A. Fekete, Tamás Körtvélyesi,
+Quantum chemical characterization of Abraham solvation parameters for gas–liquid chromatographic stationary phases,
+Journal of Chromatography A,
+Volume 1216, Issue 48,
+2009,
+Pages 8535-8544,
+ISSN 0021-9673,
+https://doi.org/10.1016/j.chroma.2009.09.074.
+(https://www.sciencedirect.com/science/article/pii/S0021967309014617)
+Abstract: Quantum chemical based investigation is presented on the Abraham solvation parameters for 23 molecular (non-polymeric) GLC stationary phases. PM6 semiempirical calculations combined with conductor-like screening model (COSMO) have been utilized. Comprehensive search for an optimal model was carried out, based on best subset selection from 86 variables considered. A unified quantitative structure–property relationship model has been developed for all five Abraham parameters reported. The selected set of five structure-driven descriptors was subjected to statistical analyses, and was shown to be useful for stationary phase classification.
+Keywords: QSPR; Quantitative structure–property relationship; Linear solvation energy relationships (LSERs); Stationary phase; Abraham solvation model; Quantum chemical; Semiempirical; Chemometrics
+
+Yinghua Ji, Juju Hu,
+Dynamical decoupling-assisted quantum parameter estimation with initial system-environment correlations,
+Optik,
+Volume 227,
+2021,
+165689,
+ISSN 0030-4026,
+https://doi.org/10.1016/j.ijleo.2020.165689.
+(https://www.sciencedirect.com/science/article/pii/S0030402620315205)
+Abstract: Decoherence is the main obstacle to quantum precision measurement. One must adopt appropriate control strategies to suppress decoherence. In this paper, we study the dephasing model of the system-environment with initial correlation, and use the quantum Fisher information (QFI) as the tool to explore the effect of dynamical decoupling pulses on inhibiting decoherence and improving the estimation precision of quantum parameters. We firstly study the influence of the initial correlations and initial quantum state on the dynamical evolution of a single qubit in this mode. Based on numerical calculations, in the Ohmic and the super-Ohmic thermal reservoir, we find that the periodic dynamical decoupling (PDD) sequence can significantly reduce the amplitude of the decoherence function, except for the "anti-Zeno" effect when the number of pulses is relatively small. By a judicious choice of the PDD pulse frequency, the dynamical decoupling pulses can effectively enhance the precision of quantum parameter estimation. And due to the peak structure existing in the decoherence function, the effect of applying Uhrig dynamical decoupling (UDD) sequence on the model is not ideal.
+Keywords: Parameter estimation; Dynamical decoupling; Quantum fisher information; Initial system-environment correlations
+
+Bjørn K. Alsberg, Håvard Bjerke, Gunn M. Navestad, Per-Olof Åstrand,
+GaussDal: An open source database management system for quantum chemical computations,
+Computer Physics Communications,
+Volume 171, Issue 2,
+2005,
+Pages 133-153,
+ISSN 0010-4655,
+https://doi.org/10.1016/j.cpc.2005.04.008.
+(https://www.sciencedirect.com/science/article/pii/S0010465505002869)
+Abstract: An open source software system called GaussDal for management of results from quantum chemical computations is presented. Chemical data contained in output files from different quantum chemical programs are automatically extracted and incorporated into a relational database (PostgreSQL). The Structural Query Language (SQL) is used to extract combinations of chemical properties (e.g., molecules, orbitals, thermo-chemical properties, basis sets etc.) into data tables for further data analysis, processing and visualization. This type of data management is particularly suited for projects involving a large number of molecules. In the current version of GaussDal, parsers for Gaussian and Dalton output files are supported, however future versions may also include parsers for other quantum chemical programs. For visualization and analysis of generated data tables from GaussDal we have used the locally developed open source software SciCraft.
+Program summary
+Title of program: GaussDal Catalogue identifier: ADVT Program summary URL: http://cpc.cs.qub.ac.uk/summaries/ADVT Program obtainable from: CPC Program Library, Queen's University of Belfast, N. Ireland Computers: Any Operating system under which the system has been tested: Linux Programming language used: Python Memory required to execute with typical data: 256 MB No. of bits in word: 32 or 64 No. of processors used: 1 Has the code been vectorized or parallelized?: No No. of lines in distributed program, including test data, etc: 543 531 No. of bytes in distribution program, including test data, etc: 7 718 121 Distribution format: tar.gzip file Nature of physical problem: Handling of large amounts of data from quantum chemistry computations. Method of solution: Use of SQL based database and quantum chemistry software specific parsers. Restriction on the complexity of the problem: Program is currently limited to Gaussian and Dalton output, but expandable to other formats. Generates subsets of multiple data tables from output files.
+Keywords: Quantum chemistry; Data management; Structural query language (SQL); Database
+
+Francesco Amato, Matteo Cicalese, Luca Contrasto, Giacomo Cubicciotti, Gerardo D’Ambola, Antonio La Marca, Giuseppe Pagano, Fiorentino Tomeo, Gennaro Alessio Robertazzi, Gabriele Vassallo, Giovanni Acampora, Autilia Vitiello, Gemma Catolino, Giammaria Giordano, Stefano Lambiase, Valeria Pontillo, Giulia Sellitto, Filomena Ferrucci, Fabio Palomba,
+QuantuMoonLight: A low-code platform to experiment with quantum machine learning,
+SoftwareX,
+Volume 22,
+2023,
+101399,
+ISSN 2352-7110,
+https://doi.org/10.1016/j.softx.2023.101399.
+(https://www.sciencedirect.com/science/article/pii/S235271102300095X)
+Abstract: Nowadays, machine learning is being used to address multiple problems in various research fields, with software engineering researchers being among the most active users of machine learning mechanisms. Recent advances revolve around the use of quantum machine learning, which promises to revolutionize program computation and boost software systems’ problem-solving capabilities. However, using quantum computing technologies is not trivial and requires interdisciplinary skills and expertise. For such a reason, we propose QuantuMoonLight, a community-based low-code platform that allows researchers and practitioners to configure and experiment with quantum machine learning pipelines, compare them with classic machine learning algorithms, and share lessons learned and experience reports. We showcase the architecture and main features of QuantuMoonLight, other than discussing its envisioned impact on research and practice.
+Keywords: Quantum ML; Low-code platforms; Artificial intelligence
+
+Huanlai Xing, Yuefeng Ji, Lin Bai, Yongmei Sun,
+An improved quantum-inspired evolutionary algorithm for coding resource optimization based network coding multicast scheme,
+AEU - International Journal of Electronics and Communications,
+Volume 64, Issue 12,
+2010,
+Pages 1105-1113,
+ISSN 1434-8411,
+https://doi.org/10.1016/j.aeue.2009.11.012.
+(https://www.sciencedirect.com/science/article/pii/S143484110900329X)
+Abstract: This paper investigates how to minimize the required coding resources in network-coding-based multicast scenarios. An evolutionary algorithm (MEQEA) is proposed to address the above problem. Based on quantum-inspired evolutionary algorithm (QEA), MEQEA introduces multi-granularity evolution mechanism which allows different chromosomes, at each generation, to have different rotation angle step values for update. In virtue of this mechanism, MEQEA significantly improves its capability of exploration and exploitation, since its optimization performance is no longer overly dependant upon the single rotation angle step scheme shared by all chromosomes. MEQEA also presents an adaptive quantum mutation operation which is able to prevent local search efficiently. Simulations are carried out over a number of network topologies. The results show that MEQEA outperforms other heuristic algorithms and is characterized by high success ratio, fast convergence, and excellent global-search capability.
+Keywords: Multicast; Network coding; Evolutionary algorithm; Quantum computation
+
+A.B. de Avila, R.H.S. Reiser, M.L. Pilla, A.C. Yamin,
+State-of-the-art quantum computing simulators: Features, optimizations, and improvements for D-GM,
+Neurocomputing,
+Volume 393,
+2020,
+Pages 223-233,
+ISSN 0925-2312,
+https://doi.org/10.1016/j.neucom.2019.01.118.
+(https://www.sciencedirect.com/science/article/pii/S0925231219310690)
+Abstract: Quantum computing is strongly limited by physical implementations of quantum computers. Currently, development of quantum computing algorithms is carried out by analytic or simulation procedures while quantum computers are not widely available. Although quantum computing simulation is parallel by nature, spatial and temporal complexity are major performance hazards. The exponential increase in memory and global access to quantum states in simulations limit not only the number of qubits but also quantum transformations. Considering these scenarios, six quantum simulators are studied, in order to find out their main features and simulation results considering implementations classified in single/multiple processor and accelerator architectures. The main strategies used to improve performance in these architectures provide relevant parameters for the development of the new extension of the Distributed Geometric Machine environment proposed in this paper. Shor’s and Grover’s algorithms are simulated and compared to previous D-GM results and to LIQUi|⟩’s simulator, showing improvements as relative speedups up to 22.2 ×  in relation to the previous version and up to 910.46 ×  when compared to LIQUi|⟩.
+Keywords: Quantum computing; Quantum computing simulation; Parallel processing
+
+Rakesh Kumar S, Deepa N, Gayathri N, Devi T,
+Chapter Eighteen - The challenges and concerns of quantum computing,
+Editor(s): Pethuru Raj, Kavita Saini, Brij B. Gupta,
+Advances in Computers,
+Elsevier,
+Volume 138,
+2025,
+Pages 449-471,
+ISSN 0065-2458,
+ISBN 9780323914789,
+https://doi.org/10.1016/bs.adcom.2025.03.009.
+(https://www.sciencedirect.com/science/article/pii/S0065245825000439)
+Abstract: Computers and other technologies are developing many emerging techniques and research broad areas. In general mechanics used in many complex challenges are dealt with perceptions and various solutions. Applications such as learning platforms, software engineering or finances etc are approximately in need of optimized solutions. Quantum computing is one such stream where laws and engineering mechanics can be applied to enhance the classification, speed or capability of changes in all such applications. In view of disruptive frameworks the unorganized data from financial,marketing or organization produced data are facing access or performance issues. Computational and quantum theory in terms of quantum distribution illustrates the behavioral changes in data where tasks can be reduced based on grouping bits of storage in an efficient masking form. Tasks and its ability has estimated the risk factors on which the failures occur based on identity recognition along with parallel processing. Binary numbers 0 and 1 were used in classical computation where the boolean expressions or other principles were extracting the information in huge steps to make decisions. Quantum bit in short Qubit is a basic notation used for extraction of data when the binary values are identified as classic data from multiprocessor devices.To avoid the data leakages, slower performance that are represented in classic system binary unit these quantum theory based computation can be upgraded. This research work mainly focuses on Healthcare, nowadays healthcare field works with a huge amount of data like patients details, doctors details, medical history of patients, schedule of patients and doctors, drug designing also one of it work. This data processing needs more efficiency and computational power, the proposed model MultiQubit Modeling Optimization Algorithm (MQMOA) able to handle this with the high processing power of quantum technology. This can improve the convergence issue and also explore the stages of operation that can reduce the premature failure in scheduling.
+Keywords: Multiprocessor; MultiQubit modeling optimization algorithm; Scheduling; Quantum computing; Qubit
+
+Eufrozina A. Hoffmann, Zoltan A. Fekete, Robert Rajkó, István Pálinkó, Tamás Körtvélyesi,
+Theoretical characterization of gas–liquid chromatographic stationary phases with quantum chemical descriptors,
+Journal of Chromatography A,
+Volume 1216, Issue 12,
+2009,
+Pages 2540-2547,
+ISSN 0021-9673,
+https://doi.org/10.1016/j.chroma.2009.01.026.
+(https://www.sciencedirect.com/science/article/pii/S0021967309000697)
+Abstract: Quantitative structure–property relationship (QSPR) solvent model has been developed for the McReynolds constants (prototypical solutes) on 36 gas–liquid chromatographic stationary phases. PM6 semiempirical quantum chemical calculations combined with conductor-like screening model (COSMO) has been utilized. From 276 descriptors considered, forward stepwise variable selection, followed by best subset selection, yielded linear regression models containing six purely quantum chemical and two hybrid, topologically based descriptors. Internal (leave-one-out and bootstrap) as well as external validation methods confirmed the predictive power of these structure-driven models across all 10 McReynolds constants, with 40 Kováts-index units overall root-mean-square prediction error estimate.
+Keywords: QSPR; Stationary phase; McReynolds constants; Quantum chemical; Semiempirical; Chemometrics
+
+H.H. Pattee,
+Quantum mechanics, heredity and the origin of life,
+Journal of Theoretical Biology,
+Volume 17, Issue 3,
+1967,
+Pages 410-420,
+ISSN 0022-5193,
+https://doi.org/10.1016/0022-5193(67)90101-4.
+(https://www.sciencedirect.com/science/article/pii/0022519367901014)
+Abstract: The concept of heredity is expressed in terms of the theory of evolution and quantum theory, and is found to differ from current molecular biological concepts. A necessary condition for hereditary transmission is a classification process or a many-one mapping. A macroscopic physical system which represents a classification process requires a non-holonomic constraint. A molecular representation of a non-holonomic constraint requires a specific rate control process or tactic catalysis. It is concluded that a quantum theory of measurement is needed to explain enzymes as well as the reliability of biological evolution.
+
+Ricardo Pérez-Castillo, Manuel A. Serrano, Mario Piattini,
+Software modernization to embrace quantum technology,
+Advances in Engineering Software,
+Volume 151,
+2021,
+102933,
+ISSN 0965-9978,
+https://doi.org/10.1016/j.advengsoft.2020.102933.
+(https://www.sciencedirect.com/science/article/pii/S0965997820309790)
+Abstract: Quantum Computing is becoming an increasingly mature area, with a simultaneous escalation of investment in many sectors. Quantum technology will revolutionize all the engineering fields. For example, companies will need to add quantum computing progressively to some or all of their daily operations. It is clear that all existing classical information systems cannot be done away with. Rather than that occurring, it is expected that some quantum algorithms will be added, so that they can work alongside classical information systems. There has been no systematic solution offered to deal with this challenge so far. This research proposes a software modernization approach (model-driven reengineering) designed to restructure classical systems to work in conjunction with quantum systems, thereby providing target environments that combine both of these computational paradigms. The approach proposed is systematic, and based on existing software engineering standards like the Knowledge Discovery Metamodel and the Unified Modelling Language. It could therefore be applied in industry in a way that complies with the existing software evolution processes. The independence of this proposal with respect to quantum programming environments is also guaranteed, making its application feasible in the changing environment in today's quantum industry. The main implication of this approach is technical, but also economic, since it enables the reuse of the knowledge embedded in legacy systems, while at the same time the new quantum-based projects are speeded up.
+Keywords: Quantum; Software Modernization; Reengineering; KDM; UML
+
+Dominique J Monlezun,
+Chapter 4 - Quantum AI for medicine,
+Quantum Health AI,
+Academic Press,
+2025,
+Pages 105-124,
+ISBN 9780443333538,
+https://doi.org/10.1016/B978-0-443-33353-8.00001-1.
+(https://www.sciencedirect.com/science/article/pii/B9780443333538000011)
+Abstract: This chapter maps the historical evolution of modern medicine powered by the rapid globalization of scientific advances and supply chains. It introduces the emergence of sovereign artificial intelligence (AI) as more developing countries and developed countries seek to build out their resilient quantum computing-powered AI infrastructure and capacities to catalyze greater and more equitable improvements in healthcare outcomes and the inter-related economic prosperity sustaining them. The chapter summarizes the leading medical applications of quantum AI in quantum machine learning and public–private partnerships—including with Nvidia, IBM, Cleveland Clinic, and Mayo Clinic—bringing us closer to smart healthcare through digital platforms, digital twins, in-silico (digital) clinical trials, translational multiomics, intelligent micronanorobots, and swarm quantum AI.
+Keywords: Digital platform; digital twins; in-silico trial; multiomics; nano-robotics; smart healthcare; sovereign AI; swarm AI
+
+José Luis Hevia, Guido Peterssen, Mario Piattini,
+qSOA®: Dynamic integration for hybrid quantum/Classical software systems,
+Journal of Systems and Software,
+Volume 214,
+2024,
+112061,
+ISSN 0164-1212,
+https://doi.org/10.1016/j.jss.2024.112061.
+(https://www.sciencedirect.com/science/article/pii/S0164121224001067)
+Abstract: This is the “quantum decade” when quantum computers are proving to be more useful for some types of processing than their classical counterparts. The solutions of the future will combine classical IT with quantum algorithms and applications. However, there is very little work that addresses this issue. Each manufacturer provides specific tools for their products, which makes integration between quantum and classical systems a costly and time-consuming process. We believe that we should follow good software engineering principles and best practices to build platforms and tools that insulate software and systems engineers from implementation details and provide them with adequate support. In this paper we propose qSOA® as a mechanism for the dynamic integration of hybrid (quantum/classical) software systems and present in detail an SDK for Python. qSOA® provides a set of well-defined functions with which a classical system can access quantum products as if they were a piece of classical software, accessing the use case and not its complexities. In addition to some examples that illustrates its operation in real cases, we present the evaluation of qSOA® by 200 quantum software developers in a workshop in collaboration with AWS Braket.
+Keywords: qSOA; SOA; Hybrid systems; Classical/quantum integration
+
+Mohammad Amin Amini, Iraj Khodadadi, Heidar Tavilani, Roghayeh Abbasalipourkabir, Mehdi Azizi, Khodabakhsh Rashidi, Hadi Samadian, Jamshid Karimi,
+Fabrication, characterization, and application of gelatin/alginate-based hydrogels incorporating selenium-doped deferoxamine-derived carbon quantum dots: In vitro and in vivo studies,
+International Journal of Biological Macromolecules,
+Volume 303,
+2025,
+140569,
+ISSN 0141-8130,
+https://doi.org/10.1016/j.ijbiomac.2025.140569.
+(https://www.sciencedirect.com/science/article/pii/S0141813025011183)
+Abstract: This study developed a gelatin/alginate-based nanocomposite hydrogel (NC gel), incorporating selenium-doped deferoxamine-derived carbon quantum dots (Se.DFO-CQDs). Initially, Se.DFO-CQDs were synthesized and characterized through several tests, and subsequently, NC gels were created using an dual crosslinking method and analyzed through characterization tests such as SEM, EDX, FT-IR, XRD, tensile strength, water uptake, water vapor transmission rate, weight loss, porosity, blood compatibility, microbial penetration, and DPPH. In vivo studies revealed that NC gels containing Se.DFO-CQDs at 50 % and 0 % exhibited higher wound closure percentages than the control group. The highest wound closure percentage was observed in NC gels with Se.DFO-CQDs at 50 %, reaching 85.7 ± 3.98 % on the 7th day and 98.1 ± 3.95 % on the 14th day. Histological examinations demonstrated that NC gels with Se.DFO-CQDs at 50 % promoted more significant neovascularization, re-epithelialization, and collagen synthesis. Additionally, RT-qPCR results indicated that NC gels with Se.DFO-CQDs at 50 % significantly upregulated the mRNA expression of VEGF-A, bFGF, PDGF-b, and lncRNA GAS5 on the 7th day and COL1A1 on the 14th day. In conclusion, our findings suggest that the NC gels with Se.DFO-CQDs at 50 % show promise for enhancing wound healing and skin regeneration, potentially offering clinical applications.
+Keywords: Wound healing; Hydrogel; Carbon quantum dot; Deferoxamine; Selenium
+
+J.M.A. Figueiredo,
+Quantum probability calculations using a first-principles quantum Monte Carlo method,
+Physica A: Statistical Mechanics and its Applications,
+Volume 386, Issue 1,
+2007,
+Pages 167-175,
+ISSN 0378-4371,
+https://doi.org/10.1016/j.physa.2007.08.001.
+(https://www.sciencedirect.com/science/article/pii/S0378437107008278)
+Abstract: A first-principles Monte Carlo code that exactly simulates quantum dynamics is presented which makes no use of amplitude calculations, only noise sources. The subtle question concerning how to map random choices in amplitude interferences is explained. In this formalism negative values of the Wigner function have clear logical meaning.
+Keywords: Quantum Monte Carlo; Stochastic process; Quasiprobabilities; Wigner function; Harmonic oscillator
+
+Aakash Ahmad, Ahmed B. Altamimi, Jamal Aqib,
+A reference architecture for quantum computing as a service,
+Journal of King Saud University - Computer and Information Sciences,
+Volume 36, Issue 6,
+2024,
+102094,
+ISSN 1319-1578,
+https://doi.org/10.1016/j.jksuci.2024.102094.
+(https://www.sciencedirect.com/science/article/pii/S1319157824001836)
+Abstract: Quantum computers (QCs) aim to disrupt the status-quo of computing – replacing traditional systems and platforms that are driven by digital circuits and modular software – with hardware and software that operate on the principle of quantum mechanics. QCs that rely on quantum mechanics can exploit quantum circuits (i.e., quantum bits for manipulating quantum gates) to achieve ‘quantum computational supremacy’ over traditional, i.e., digital computing systems. Currently, the issues that impede mass-scale adoption of quantum systems are rooted in the fact that building, maintaining, and/or programming QCs is a complex and radically distinct engineering paradigm when compared to the challenges of classical computing and software engineering. Quantum service orientation is seen as a solution that synergises the research on service computing and quantum software engineering (QSE) to allow developers and users to build and utilise quantum software services based on pay-per-shot utility computing model. The pay-per-shot model represents a single execution of instruction on quantum processing unit and it allows vendors (e.g., Amazon Braket) to offer their QC platforms, simulators, and software services to end-users. This research contributes by (i) developing a reference architecture for enabling Quantum Computing as a Service (QCaaS), (ii) implementing microservices with the quantum-classic split pattern as an architectural use-case, and (iii) evaluating the architecture based on practitioners’ feedback. The proposed reference architecture follows a layered software pattern to support the three phases of service lifecycle namely development, deployment, and split of quantum software services. In the QSE context, the research focuses on unifying architectural methods and service-orientation patterns to promote reuse knowledge and best practices to tackle emerging and futuristic challenges of architecting QCaaS.
+Keywords: Quantum software; Software engineering; Software architecture; Service computing; Quantum service computing
+
+C.H. Woo,
+Quantum field theory and algorithmic complexity,
+Physics Letters B,
+Volume 168, Issue 4,
+1986,
+Pages 376-380,
+ISSN 0370-2693,
+https://doi.org/10.1016/0370-2693(86)91647-3.
+(https://www.sciencedirect.com/science/article/pii/0370269386916473)
+Abstract: Almost any discrete field theory can be regarded as a Turing machine operating on programs that are weighted accoriding to a universal form of distribution. Certain generic field configurations are rare regardless of what the lagrangian is.
