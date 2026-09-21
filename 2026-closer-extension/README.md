@@ -15,6 +15,8 @@ Two use cases are provided:
 
 The repository also contains the raw data used for the runtime analysis and user study reported in the paper.
 
+You can also watch the demo:
+[![Watch the demo](https://github.com/UST-QuAntiL/QuantME-UseCases/blob/feature/2026-closer-extension/2026-closer-extension/docker/img/thumbnail.png?raw=true)](https://youtu.be/m26ckeMa3sM)
 ---
 
 ## Repository Contents
