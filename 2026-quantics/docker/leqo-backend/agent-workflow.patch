@@ -1,0 +1,67 @@
+diff --git a/app/transformation_manager/bpmn_builder.py b/app/transformation_manager/bpmn_builder.py
+index e9d5121..bac8fd0 100644
+--- a/app/transformation_manager/bpmn_builder.py
++++ b/app/transformation_manager/bpmn_builder.py
+@@ -294,7 +294,7 @@ class BpmnBuilder:
+             ET.SubElement(
+                 ext_msg,
+                 self.qn(ZEEBE_NS, "subscription"),
+-                {"correlationKey": "=ai-agent-message"},
++                {"correlationKey": '="ai-agent-message"'},
+             )
+ 
+         self._create_diagram()
+@@ -2279,7 +2279,7 @@ class BpmnBuilder:
+             self.qn(ZEEBE_NS, "adHoc"),
+             {
+                 "outputCollection": "toolCallResults",
+-                "outputElement": "={&#10;  id: toolCall._meta.id,&#10;  name: toolCall._meta.name,&#10;  content: toolCallResult&#10;}",
++                "outputElement": "={\n  id: toolCall._meta.id,\n  name: toolCall._meta.name,\n  content: toolCallResult\n}",
+             },
+         )
+         ET.SubElement(
+@@ -3143,6 +3143,13 @@ class BpmnBuilder:
+             )
+             # Based on 'userSatisfied' key in the feedback form
+             cond.text = "=userSatisfied = null or userSatisfied = false"
++        elif "_satisfied" in src and self.is_agentic_flow:
++            cond = ET.SubElement(
++                sf,
++                self.qn(BPMN2_NS, "conditionExpression"),
++                {self.qn(XSI_NS, "type"): "bpmn:tFormalExpression"},
++            )
++            cond.text = "=userSatisfied = true"
+         # gateway conditions
+         elif src.endswith("_gateway_2"):
+             cond = ET.SubElement(
+@@ -3368,6 +3375,9 @@ class BpmnBuilder:
+         mapping_start_id = f"Start_{node_id}_{mapping_uuid}_{label}"
+         mapping_end_id = f"End_{node_id}_{mapping_uuid}_{label}"
+ 
++        # the problem has to be transformed to a QUBO before it is solved
++        mapping_blocks = sorted(mapping_blocks, key=lambda block: block != "QUBO")
++
+         ######## chain of elements #########
+         sub_process = ET.SubElement(
+             parent_process,
+@@ -3403,9 +3413,9 @@ class BpmnBuilder:
+             ioMapping = ET.SubElement(ext, self.qn(ZEEBE_NS, "ioMapping"))
+             input_sources = [
+                 "POST",
+-                f"=http://host.docker.internal:5000/{block.lower()}",  # block or block_name?
++                f'="http://host.docker.internal:5000/{block.lower()}"',
+                 "noAuth",
+-                inputs,
++                json.dumps(inputs),
+                 "20",
+                 "20",
+             ]
+@@ -3428,7 +3438,7 @@ class BpmnBuilder:
+             task_headers = ET.SubElement(ext, self.qn(ZEEBE_NS, "taskHeaders"))
+             task_header_key_values = {
+                 "resultVariable": "quantumResponse",
+-                "resultExpression": "={ output: { result: response.body } }",
++                "resultExpression": "={ output: { result: response.body }, toolCallResult: response.body }",
+             }
+             for k, v in task_header_key_values.items():
+                 ET.SubElement(

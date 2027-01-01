@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "name": "MaxCut with QAOA",
+    "description": "Splits five locations into two groups so that as many roads as possible go between the groups.",
+    "author": "",
+    "containsPlaceholder": false,
+    "id": "flow-1790085091730",
+    "timestamp": "2026-09-22T13:51:31.730Z"
+  },
+  "nodes": [
+    {
+      "id": "edges",
+      "type": "dataTypeNode",
+      "position": {
+        "x": 0,
+        "y": 20
+      },
+      "data": {
+        "label": "Array",
+        "inputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "identifiers": [
+          "array0"
+        ],
+        "inputTypes": [],
+        "outputTypes": {
+          "0": "Array"
+        },
+        "dataType": "Array",
+        "value": "[[0,1],[0,2],[0,3],[1,2],[1,3],[1,4],[2,3]]",
+        "outputIdentifier": "",
+        "numberQuantumInputs": 0,
+        "numberQuantumOutputs": 0,
+        "numberClassicalInputs": 0,
+        "numberClassicalOutputs": 1
+      },
+      "width": 450,
+      "height": 270,
+      "positionAbsolute": {
+        "x": 0,
+        "y": 20
+      }
+    },
+    {
+      "id": "gamma",
+      "type": "dataTypeNode",
+      "position": {
+        "x": 0,
+        "y": 330
+      },
+      "data": {
+        "label": "Array",
+        "inputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "identifiers": [
+          "array1"
+        ],
+        "inputTypes": [],
+        "outputTypes": {
+          "0": "Array"
+        },
+        "dataType": "Array",
+        "value": "0.5",
+        "outputIdentifier": "",
+        "numberQuantumInputs": 0,
+        "numberQuantumOutputs": 0,
+        "numberClassicalInputs": 0,
+        "numberClassicalOutputs": 1
+      },
+      "width": 450,
+      "height": 270,
+      "positionAbsolute": {
+        "x": 0,
+        "y": 330
+      }
+    },
+    {
+      "id": "beta",
+      "type": "dataTypeNode",
+      "position": {
+        "x": 0,
+        "y": 640
+      },
+      "data": {
+        "label": "Array",
+        "inputs": [],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          true,
+          false
+        ],
+        "identifiers": [
+          "array2"
+        ],
+        "inputTypes": [],
+        "outputTypes": {
+          "0": "Array"
+        },
+        "dataType": "Array",
+        "value": "0.5",
+        "outputIdentifier": "",
+        "numberQuantumInputs": 0,
+        "numberQuantumOutputs": 0,
+        "numberClassicalInputs": 0,
+        "numberClassicalOutputs": 1
+      },
+      "width": 450,
+      "height": 270,
+      "positionAbsolute": {
+        "x": 0,
+        "y": 640
+      }
+    },
+    {
+      "id": "qaoa",
+      "type": "qaoa",
+      "position": {
+        "x": 570,
+        "y": 150
+      },
+      "data": {
+        "label": "QAOA Ansatz",
+        "inputs": [
+          {
+            "id": "edges",
+            "edgeId": "bd6b354f-f802-4169-bf05-ebf5385bd9bf",
+            "identifiers": [
+              "array0"
+            ],
+            "targetHandle": "classicalHandleQAOAInput0qaoa"
+          },
+          {
+            "id": "gamma",
+            "edgeId": "511065a7-d22c-419e-af96-2874fa498b9c",
+            "identifiers": [
+              "array1"
+            ],
+            "targetHandle": "classicalHandleQAOAInput1qaoa"
+          },
+          {
+            "id": "beta",
+            "edgeId": "0ed31fad-07b5-49e8-8338-059fca1e1cfc",
+            "identifiers": [
+              "array2"
+            ],
+            "targetHandle": "classicalHandleQAOAInput2qaoa"
+          }
+        ],
+        "children": [],
+        "implementation": "",
+        "implementationType": "",
+        "uncomputeImplementationType": "",
+        "uncomputeImplementation": "",
+        "completionGuaranteed": true,
+        "compactOptions": [
+          false,
+          true
+        ],
+        "identifiers": [
+          "qaoa0"
+        ],
+        "inputTypes": [
+          "array",
+          "array",
+          "array"
+        ],
+        "outputTypes": {
+          "0": "quantum register"
+        },
+        "problem": "MaxCut",
+        "p": 1,
+        "gamma": "0.5",
+        "beta": "0.5",
+        "outputIdentifier": "",
+        "outputs": [
+          {
+            "identifier": "",
+            "size": "",
+            "type": "quantum"
+          }
+        ],
+        "numberQuantumInputs": 0,
+        "numberQuantumOutputs": 1,
+        "numberClassicalInputs": 3,
+        "numberClassicalOutputs": 0,
+        "optimizer": "COBYLA",
+        "maxIterations": 20
+      },
+      "width": 320,
+      "height": 550,
+      "positionAbsolute": {
+        "x": 570,
+        "y": 150
+      },
+      "selected": false,
+      "dragging": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "edges",
+      "sourceHandle": "classicalHandleDataTypeOutput0edges",
+      "target": "qaoa",
+      "targetHandle": "classicalHandleQAOAInput0qaoa",
+      "type": "classicalEdge",
+      "id": "bd6b354f-f802-4169-bf05-ebf5385bd9bf",
+      "markerEnd": {
+        "type": "arrowclosed",
+        "width": 20,
+        "height": 20,
+        "color": "#F5A843",
+        "hidden": false
+      },
+      "hidden": false
+    },
+    {
+      "source": "gamma",
+      "sourceHandle": "classicalHandleDataTypeOutput0gamma",
+      "target": "qaoa",
+      "targetHandle": "classicalHandleQAOAInput1qaoa",
+      "type": "classicalEdge",
+      "id": "511065a7-d22c-419e-af96-2874fa498b9c",
+      "markerEnd": {
+        "type": "arrowclosed",
+        "width": 20,
+        "height": 20,
+        "color": "#F5A843",
+        "hidden": false
+      },
+      "hidden": false
+    },
+    {
+      "source": "beta",
+      "sourceHandle": "classicalHandleDataTypeOutput0beta",
+      "target": "qaoa",
+      "targetHandle": "classicalHandleQAOAInput2qaoa",
+      "type": "classicalEdge",
+      "id": "0ed31fad-07b5-49e8-8338-059fca1e1cfc",
+      "markerEnd": {
+        "type": "arrowclosed",
+        "width": 20,
+        "height": 20,
+        "color": "#F5A843",
+        "hidden": false
+      },
+      "hidden": false
+    }
+  ],
+  "viewport": {
+    "x": 141.65154226253043,
+    "y": 221.61852455050973,
+    "zoom": 0.622437117691085
+  }
+}

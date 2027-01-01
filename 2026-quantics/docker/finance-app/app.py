@@ -21,6 +21,7 @@ from qiskit_algorithms.utils import algorithm_globals
 from qiskit_finance.applications.optimization import PortfolioOptimization
 from qiskit_finance.data_providers import RandomDataProvider, YahooDataProvider
 from qiskit_optimization.algorithms import MinimumEigenOptimizer
+from qiskit_optimization.converters import QuadraticProgramToQubo
 
 app = Flask(__name__)
 
@@ -52,6 +53,36 @@ def build_portfolio_problem(num_assets, stocks, token, q, budget):
     )
 
     return portfolio.to_quadratic_program()
+
+
+@app.route("/qubo", methods=["POST"])
+def transform_to_qubo():
+    try:
+        body = request.get_json()
+
+        num_assets = body.get("num_assets")
+        stocks = body.get("stocks", [])
+        token = body.get("token", None)
+        q = body.get("q")
+        budget = body.get("budget")
+
+        if not num_assets or q is None or budget is None:
+            return jsonify({"error": "num_assets, q and budget are required"}), 400
+
+        qp = build_portfolio_problem(num_assets, stocks, token, q, budget)
+        qubo = QuadraticProgramToQubo().convert(qp)
+
+        # minimize constant + linear * x + x^T * quadratic * x
+        return jsonify({
+            "variables": [variable.name for variable in qubo.variables],
+            "constant": float(qubo.objective.constant),
+            "linear": qubo.objective.linear.to_array().tolist(),
+            "quadratic": qubo.objective.quadratic.to_array().tolist()
+        })
+
+    except Exception as e:
+        print("failed qubo")
+        return jsonify({"error": str(e)}), 500
 
 
 @app.route("/vqe", methods=["POST"])

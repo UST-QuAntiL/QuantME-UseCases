@@ -1,132 +1,156 @@
 # QUANCOM 2026
 
-This repository accompanies the QUANCOM 2026 demo paper and provides a research prototype of the **Qonstruct: A Collaborative Low-Code Platform for Quantum Application Design and Execution** together with a complete execution environment for collaborative design of quantum low-code models.
+This repository accompanies the QUANCOM 2026 demo paper **Qonstruct: A Collaborative Low-Code Platform for Quantum Application Design and Execution** and provides the research prototype together with a complete execution environment.
 
-The artifact demonstrates how quantum experts and beginners model quantum applications collaboratively to increase the number of available models but also to laern each others vocabulary.
+The prototype demonstrates how quantum experts and beginners model quantum applications collaboratively and learn each other's vocabulary.
+In the use case, two users jointly model Grover's search algorithm to find the element 1 and execute it on a simulator.
 
-The goal is to collaboratively model Grover's search algorithm to find the element 1.
-
-The demonstration video illustrated the below use case:
+The video demonstrates the use case. The user interface has changed slightly since the recording:
 
 ▶️ **Demo:** [https://youtu.be/itQvH99c-lk](https://youtu.be/itQvH99c-lk)
 
 [![Demo Video](docs/graphics/thumbnail.png)](https://youtu.be/itQvH99c-lk)
+
 ---
 
 ## Overview
 
-The system consists of the following components:
-
-- **Quantum Low-Code Modeler**  
-  A web-based graphical modeling environment that enables the collaborative design of quantum applications. It provides visual elements to specify problems at a high level of abstraction instead of quantum circuits.
-
-- **Backend Transformation Service**  
-  A service that automatically transforms the low-code models into executable quantum circuits.
-
-- **Qunicorn**
-Middleware for the execution of quantum circuits on different quantum cloud providers.
+| Component | Purpose | URL |
+| --- | --- | --- |
+| [Quantum Low-Code Modeler (Qonstruct)](https://github.com/LEQO-Framework/low-code-modeler) | Collaborative graphical modeling of quantum applications | http://localhost:4242 |
+| Collaboration Backend | Synchronizes the model between the users | ws://localhost:1234 |
+| [Low-Code Backend](https://github.com/LEQO-Framework/leqo-backend) | Transforms the model into an executable quantum circuit | http://localhost:8000/docs |
+| [Qunicorn](https://github.com/qunicorn/qunicorn-core) | Executes quantum circuits on different quantum cloud providers and simulators | http://localhost:8080 |
+| Camunda Engine | Only needed for the compilation target "Workflow" | http://localhost:8090/camunda |
 
 ---
 
 ## 1. Start the Services
 
-Run the following commands to start all services:
+Install [Docker](https://docs.docker.com/get-docker/) with Docker Compose and run:
 
 ```
-git clone https://github.com/LaviniaStiliadou/2026-quancom.git
-cd docker
-docker-compose up
+git clone https://github.com/UST-QuAntiL/QuantME-UseCases.git
+cd QuantME-UseCases/2026-quancom/docker
+docker compose up --build
 ```
+
+The first start takes several minutes. Qunicorn needs one to two minutes more than the modeler until it accepts requests.
+
 ---
 
 ## 2. Open the Quantum Low-Code Modeler
 
-Open the Quantum Low-Code Modeler at http://localhost:4242.
+Open the modeler at http://localhost:4242. You should see the start screen. This user is the beginner:
 
-You should see the Modeler start screen:
-
-![Modeler Initial](docs/graphics/0_ModelerOverview.png)
+![Modeler Overview](docs/graphics/0_ModelerOverview.png)
 
 ---
 
-## 3. Open a second tab of the Quantum Low-Code Modeler
+## 3. Open the Modeler as Expert
 
-Open a second tab of the Quantum Low-Code Modeler at http://localhost:4242 and configure this user as expert.
+Open http://localhost:4242 in a second browser window. Click on "Experience Mode" and select the experience level "Pioneer".
 
-You should see the Modeler start screen:
-
-![Modeler Initial](docs/graphics/1_ConfigureExpertMode.png)
+![Configure Expert Mode](docs/graphics/1_ConfigureExpertMode.png)
 
 ---
 
-## 4. Start the collaborative mode in both modeler
+## 4. Start the Collaboration Mode
 
-Click on "Experience Mode" and enable "Collaboration Mode".
-As illustrated in the picture, you should see now two users and two cursors.
+In both windows, open "Experience Mode", enter a user name, and enable "Collaboration Mode".
+You should see two users and two cursors.
+As the experience levels differ, each block shows both vocabularies: "E" is the name for beginners and "P" the name for experts.
 
 ![Enable Collaboration](docs/graphics/2_EnableCollaboration.png)
+
 ---
 
+## 5. Add the Start State
 
-## 5. Start Modeling
+Search for "Prepare State" and drag the block onto the canvas. The block appears in both windows.
 
-Open the "Boundary Elements" category and drag the "Prepare State" out.
-In case you want to skip the modeling, you can directly import the ![model](models/grover.json)
 ![Prepare State](docs/graphics/3_PrepareState.png)
 
+To skip the modeling, import the model [grover.json](models/grover.json) using the folder icon in the toolbar and continue with step 8.
 
-## 6. Add Oracle & Diffuser 
+---
 
-Open the "Operators" category with the subcategory "Quantum operators" and drag the "Oracle" and "Grover Diffuser" out.
-Connect all the tasks together.
+## 6. Add Oracle and Diffuser
 
-![Oracle](docs/graphics/4_Grover.png)
+Add the blocks "Universal Oracle" and "Grover Diffuser" and connect the blocks.
 
-## 7. Add Measurement & missing attributes
+![Oracle and Diffuser](docs/graphics/4_Grover.png)
 
-Open the "Boundary Elements" category and drag the "Measurement" out.
-Connect the "Diffuser" to the "Measurement".
+---
 
-Furthermore, let the other user add the size & oracle value and observe that the model gets synchronized.
+## 7. Add the Measurement and the Missing Values
+
+Add the block "Measurement" and connect it to the "Grover Diffuser". Then let the other user enter the values and observe that they are synchronized:
+
+- **Prepare State:** state "Uniform Superposition" and size 3
+- **Universal Oracle:** oracle mode "Phase" and marked state 1
+
 ![Measurement](docs/graphics/5_Measurement.png)
+
+The imported model looks as follows:
+
+![Complete Model](docs/graphics/5_final.png)
 
 ---
 
 ## 8. Transform the Model
 
-Click "Send to Backend" to transform the domain model into an executable circuit.
-![Transform](docs/graphics/6_SendToBackend.png)
+Click on "Model Transformation". The validation only shows a warning, as all qubits are measured if no indices are specified. Click on "Continue".
 
-Now the validation opens up, but these are only warnings that can be skipped, so click on "Continue".
 ![Validation](docs/graphics/6_SendToBackendValidation.png)
 
-Select "OpenQASM3" as transformation target.
+Select the compilation target "OpenQASM3" and click on "Send".
 
-![Validation](docs/graphics/7_SendToBackendOpenqasm.png)
+![Compilation Target](docs/graphics/7_SendToBackendOpenqasm.png)
+
 ---
 
-## 9. Execute the Model
+## 9. Execute the Circuit
 
-Click "History".
-![Execute](docs/graphics/8_History.png)
+Click on "History" and open the tab "Execution". As soon as the status is `completed`, click on "Execute Circuit".
 
-Now select the model that you want to execute by clicking on "Execute Circuit". 
-![Download Result](docs/graphics/9_HistoryValidation.png)
+![History](docs/graphics/8_History.png)
 
-Continue by clicking the blue buttons to start the execution.
+Click on "Deploy" to send the circuit to Qunicorn.
 
-![Download Result](docs/graphics/10_ExecutionStart.png)
-![Download Result](docs/graphics/11_QunicornDeployment.png)
-![Download Result](docs/graphics/12_QunicornDeployment2.png)
+![Deploy](docs/graphics/10_ExecutionStart.png)
+
+Enter the quantum device `aer_simulator`, the provider "IBM", and the number of shots, e.g., 1024. The simulator does not need an access token. Click on "Create".
+
+![Create Job](docs/graphics/11_QunicornDeployment.png)
+
+Click on "Execute".
+
+![Execute Job](docs/graphics/12_QunicornDeployment2.png)
+
 ---
 
-## 10. View the Result 
+## 10. View the Result
 
-When the execution is finished, you can see that the element "1" is found.
+The element 1 (`001`) is found with a probability of about 75 to 80 %. This is expected, as the model contains a single Grover iteration for eight elements.
 
 ![Result](docs/graphics/13_QunicornExecutionResult.png)
+
 ---
 
+## 11. Stop the Services
+
+```
+docker compose down
+```
+
+---
+
+## Troubleshooting
+
+- **A port is already in use:** the prototype needs the ports 1234, 4242, 8000, 8080, and 8090. Stop the application that uses the port, e.g., a local development server of the modeler on port 4242 or another prototype of this repository.
+- **The first start takes long:** the modeler is built from source at a fixed commit. Later starts reuse the image.
+- **The deployment to Qunicorn fails:** wait until http://localhost:8080 responds and try again.
 
 ## Disclaimer of Warranty
 Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE. You are solely responsible for determining the appropriateness of using or redistributing the Work and assume any risks associated with Your exercise of permissions under this License.

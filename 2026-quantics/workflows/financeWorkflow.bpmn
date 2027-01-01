@@ -87,7 +87,7 @@
         </zeebe:ioMapping>
         <zeebe:taskHeaders>
           <zeebe:header key="resultVariable" value="quantumResponse" />
-          <zeebe:header key="resultExpression" value="={ output: { result: response.body } }" />
+          <zeebe:header key="resultExpression" value="={ output: { result: response.body }, toolCallResult: response.body }" />
         </zeebe:taskHeaders>
       </bpmn:extensionElements>
        <bpmn:incoming>Flow_1r6j5qt</bpmn:incoming>
@@ -115,7 +115,7 @@
         </zeebe:ioMapping>
         <zeebe:taskHeaders>
           <zeebe:header key="resultVariable" value="quantumResponse" />
-          <zeebe:header key="resultExpression" value="={ output: { result: response.body } }" />
+          <zeebe:header key="resultExpression" value="={ output: { result: response.body }, toolCallResult: response.body }" />
         </zeebe:taskHeaders>
       </bpmn:extensionElements>
        <bpmn:incoming>Flow_08rwmdq</bpmn:incoming>
