@@ -1,0 +1,91 @@
+diff --git a/src/pdfReport.ts b/src/pdfReport.ts
+index eb4c8f4..11b6f71 100644
+--- a/src/pdfReport.ts
++++ b/src/pdfReport.ts
+@@ -261,12 +261,12 @@ function writePdf(items: Item[]): Buffer {
+ }
+ 
+ const PIPELINE_EXPLANATION =
+-  "Every generation job runs through the same pipeline. Mistral first extracts a checklist of " +
++  "Every generation job runs through the same pipeline. The LLM first extracts a checklist of " +
+   "explicit and inferred requirements from the prompt, then generates the model in QLCM notation " +
+   "from the prompt and that checklist. Values the prompt does not specify are asked from the user " +
+   "and bound to the placeholders of the checklist. The model is then validated in three stages - " +
+   "syntax, metamodel and semantics - and all three are evaluated for every candidate, even if an " +
+-  "earlier stage failed. If any stage fails, the validation report is passed back to Mistral, which " +
++  "earlier stage failed. If any stage fails, the validation report is passed back to the LLM, which " +
+   "revises the model, for at most three refinement iterations. A model that still fails after them " +
+   "makes the job fail; an accepted model is converted into the final low-code model.";
+ 
+diff --git a/src/pipelineReport.ts b/src/pipelineReport.ts
+index 52f7c91..77cfb84 100644
+--- a/src/pipelineReport.ts
++++ b/src/pipelineReport.ts
+@@ -9,7 +9,7 @@ import type { ChecklistEntry, SemanticCheck } from "./semanticScore";
+ // Lives here rather than in semanticScore.ts so that the API process can render a report without
+ // pulling in the Mistral client.
+ export const SEMANTIC_SCORE_EXPLANATION =
+-  "Before the model is generated, Mistral extracts a checklist of requirements from the prompt. " +
++  "Before the model is generated, the LLM extracts a checklist of requirements from the prompt. " +
+   "Each requirement asks for an element of a type with a value (or any value) and is either " +
+   "explicit (stated by the user) or inferred (derived from the context, e.g. an encoding the user " +
+   "did not prescribe). Values the prompt leaves open are placeholders that are bound to the values " +
+diff --git a/src/worker.ts b/src/worker.ts
+index ebe6f1f..c67cab4 100644
+--- a/src/worker.ts
++++ b/src/worker.ts
+@@ -2,7 +2,7 @@ import { leqoBackendUrl, redisConfig } from "./config";
+ import { Worker } from "bullmq";
+ import { prisma } from "./prisma";
+ import { qlcmNotationToJSON, convertCompactToCircuit } from "./qlcm";
+-import { mistral, extractText, stripCodeFences } from "./mistralClient";
++import { mistral, extractText, stripCodeFences, useCompactPrompt } from "./mistralClient";
+ import { parseQLCMNotation } from "./qlcmParse";
+ import { extractBlocks } from "./validation";
+ import {
+@@ -482,6 +482,9 @@ function getDefaultQuestion(type: string, label: string, stateContext: string =
+ }
+ 
+ function readPrompt(fileName: string): Promise<string> {
++  if (useCompactPrompt && fileName === "prompt_create_model_in_QLCM_Notation.txt") {
++    fileName = "prompt_create_model_in_QLCM_Notation_compact.txt";
++  }
+   return fs.readFile(path.join(process.cwd(), "prompts", fileName), "utf-8");
+ }
+ 
+@@ -609,7 +612,7 @@ async function runValidationAndRefinement(
+       addStep(report, {
+         phase: "refinement",
+         title: `Refinement iteration ${iteration} of ${MAX_REFINEMENT_ITERATIONS}`,
+-        note: `Re-prompting Mistral failed: ${error.message}`,
++        note: `Re-prompting the LLM failed: ${error.message}`,
+       });
+       break;
+     }
+@@ -621,7 +624,7 @@ async function runValidationAndRefinement(
+       phase: "refinement",
+       title: `Refinement iteration ${iteration} of ${MAX_REFINEMENT_ITERATIONS}`,
+       ...validationStepFields(qlcm, result),
+-      note: `Mistral revised the model based on the validation report. The revised candidate was ${
++      note: `The LLM revised the model based on the validation report. The revised candidate was ${
+         result.accepted ? "accepted" : "rejected again"
+       }.`,
+     });
+@@ -700,7 +703,7 @@ function describeChecklist(checklist: ChecklistEntry[]): string {
+     return "No usable requirements could be extracted, so the semantic score is unavailable for this job.";
+   }
+   const explicit = checklist.filter((entry) => entry.priority === "explicit").length;
+-  return `Mistral extracted ${checklist.length} requirement(s) from the prompt: ${explicit} explicit and ${
++  return `The LLM extracted ${checklist.length} requirement(s) from the prompt: ${explicit} explicit and ${
+     checklist.length - explicit
+   } inferred. The checklist is reused unchanged for every candidate:\n${checklist
+     .map((entry) => `[${entry.priority === "explicit" ? "E" : "I"}] ${entry.raw}`)
+@@ -770,7 +773,7 @@ new Worker(
+           phase: "generation",
+           title: "Element and relationship identification",
+           qlcm: qlcmNotation,
+-          note: "Mistral generated the model in QLCM notation from the prompt and the extracted requirements.",
++          note: "The LLM generated the model in QLCM notation from the prompt and the extracted requirements.",
+         });
+ 
+         if (await pauseForMissingValues(jobId, prompt, qlcmNotation, report)) return;

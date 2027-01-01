@@ -1,0 +1,138 @@
+name: modelsward-2027
+
+x-qunicorn-environment: &qunicorn-environment
+  BROKER_URL: "redis://qunicorn-redis:6379"
+  DB_URL: "postgresql+psycopg://postgres:passwd@qunicorn-postgres:5432/qunicorn"
+  NUMBA_CACHE_DIR: "/app/cache"
+
+x-generation-backend: &generation-backend
+  build: ./generation-backend
+  image: modelsward-2027/generation-backend
+  environment:
+    DATABASE_URL: postgresql://app:app@generation-postgres:5432/app
+    REDIS_HOST: generation-redis
+    REDIS_PORT: 6379
+    LEQO_BACKEND_URL: http://leqo-backend:80
+    GROQ_API_KEY: ${GROQ_API_KEY:-}
+    GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-120b}
+    MISTRAL_TOKEN: ${MISTRAL_TOKEN:-}
+  depends_on:
+    generation-postgres:
+      condition: service_healthy
+    generation-redis:
+      condition: service_healthy
+
+services:
+  ## Low-code modeler (Qonstruct)
+  frontend:
+    build: ./low-code-modeler
+    image: modelsward-2027/low-code-modeler
+    environment:
+      VITE_LOW_CODE_BACKEND: http://localhost:8000
+      VITE_GENERATION_BACKEND: http://localhost:3000
+      VITE_QUNICORN: http://localhost:8080
+      # Used by the algorithm detection in your browser
+      VITE_GROQ_TOKEN: ${GROQ_API_KEY:-}
+    ports:
+      - "4242:4242"
+
+  ## Generates low-code models from natural language: API and worker of the job queue
+  generation-api:
+    <<: *generation-backend
+    command: sh -c "npx prisma migrate deploy && npm run dev:api"
+    ports:
+      - "3000:3000"
+
+  generation-worker:
+    <<: *generation-backend
+    command: npm run dev:worker
+
+  generation-redis:
+    image: redis:7
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  generation-postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: app
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d app"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ## Transforms low-code models into quantum circuits
+  leqo-backend:
+    image: ghcr.io/leqo-framework/leqo-backend:main
+    environment:
+      POSTGRES_USER: leqo
+      POSTGRES_PASSWORD: unsave_passwd
+      POSTGRES_DB: qasm
+      POSTGRES_PORT: 5432
+      POSTGRES_HOST: leqo-postgres
+      SQLALCHEMY_DRIVER: postgresql+psycopg
+      QISKIT_COMPAT_MODE: "TRUE"
+    depends_on:
+      leqo-postgres:
+        condition: service_healthy
+    ports:
+      - "8000:80"
+
+  leqo-postgres:
+    image: postgres:16
+    shm_size: 128mb
+    environment:
+      POSTGRES_USER: leqo
+      POSTGRES_PASSWORD: unsave_passwd
+      POSTGRES_DB: qasm
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U leqo -d qasm"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ## Executes the quantum circuits (Qunicorn)
+  qunicorn-server:
+    image: ghcr.io/qunicorn/qunicorn-core:main
+    environment:
+      <<: *qunicorn-environment
+      CONTAINER_MODE: server
+      SERVER_PORT: 8080
+    depends_on:
+      qunicorn-postgres:
+        condition: service_healthy
+      qunicorn-redis:
+        condition: service_started
+    ports:
+      - "8080:8080"
+
+  qunicorn-worker:
+    image: ghcr.io/qunicorn/qunicorn-core:main
+    environment:
+      <<: *qunicorn-environment
+      CONTAINER_MODE: worker
+    depends_on:
+      qunicorn-postgres:
+        condition: service_healthy
+      qunicorn-redis:
+        condition: service_started
+
+  qunicorn-redis:
+    image: redis:7
+
+  qunicorn-postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: passwd
+      POSTGRES_DB: qunicorn
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d qunicorn"]
+      interval: 5s
+      timeout: 3s
+      retries: 20

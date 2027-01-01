@@ -1,0 +1,167 @@
+diff --git a/src/App.tsx b/src/App.tsx
+index 63086dd..76f011d 100644
+--- a/src/App.tsx
++++ b/src/App.tsx
+@@ -686,7 +686,7 @@ function App() {
+   }, [wineryEndpoint]);
+ 
+   const [openAIToken, setOpenAIToken] = useState(
+-    import.meta.env.VITE_OPENAI_TOKEN,
++    import.meta.env.VITE_GROQ_TOKEN,
+   );
+   const [mistralToken, setMistralToken] = useState(
+     import.meta.env.VITE_MISTRAL_TOKEN,
+@@ -988,6 +988,7 @@ function App() {
+     if (openAIToken) {
+       client = new OpenAI({
+         apiKey: openAIToken,
++        baseURL: "https://api.groq.com/openai/v1",
+         dangerouslyAllowBrowser: true,
+       });
+     }
+@@ -1025,7 +1026,7 @@ function App() {
+       let response;
+       try {
+         response = await client.responses.create({
+-          model: "gpt-5-nano",
++          model: "openai/gpt-oss-20b",
+           input: [
+             {
+               role: "system",
+@@ -1065,7 +1066,7 @@ If none apply, return { "algorithms": [] }.
+ 
+         return null;
+       } catch (sendError: any) {
+-        console.error("OpenAI request failed:", sendError);
++        console.error("Groq request failed:", sendError);
+         setQuantumAlgorithms(quantumAlgorithms);
+         return sendError.message || "Unknown error";
+       }
+diff --git a/src/components/QasmDiracPanel.tsx b/src/components/QasmDiracPanel.tsx
+index 7e43d6e..9af644c 100644
+--- a/src/components/QasmDiracPanel.tsx
++++ b/src/components/QasmDiracPanel.tsx
+@@ -779,10 +779,10 @@ export function QasmDiracPanel(props: Props) {
+     setMistralLoading(true);
+     setMistralExplanation(null);
+     try {
+-      const token = import.meta.env.VITE_MISTRAL_TOKEN;
++      const token = import.meta.env.VITE_GROQ_TOKEN;
+       if (!token) {
+         setMistralExplanation(
+-          "⚠ No Mistral API token found. Please add VITE_MISTRAL_TOKEN to your .env file.",
++          "⚠ No Groq API token found. Please add VITE_GROQ_TOKEN to your .env file.",
+         );
+         return;
+       }
+@@ -845,7 +845,7 @@ export function QasmDiracPanel(props: Props) {
+ 
+       const prompt = `You are a quantum computing tutor. Explain the following quantum circuit computation in simple, clear English. For each step, explain what the gate does physically and mathematically, and why the state changes the way it does.\n\nFormatting rules (follow these strictly):\n- Use LaTeX math notation with $...$ for inline math and $$...$$ for block equations.\n- Every math expression, including step headers, gate names, and tensor products (e.g. $I_0 \\otimes X_2$), MUST be wrapped in $...$. Never write LaTeX commands like \\otimes, \\text, or subscripts outside of $...$.\n- Do not use \\text{...} for gate names inside math mode; instead write the gate symbol directly, e.g. write $\\text{CNOT}_{2,3}$ as $CNOT_{2,3}$ using plain uppercase letters, not \\text.\n- CRITICAL: A $$...$$ block equation MUST be the ONLY thing on its line (on its own line, with nothing else before or after it). NEVER write a line that mixes plain text with $$...$$, and NEVER put more than one $$...$$ on the same line (e.g. NEVER write something like "X|0\\rangle = $$\\begin{pmatrix}...\\end{pmatrix}$$ = |1\\rangle" all on one line). If you want to show a full calculation with matrices inline in a sentence, use inline $...$ math instead of $$...$$, or put the entire calculation as a single standalone $$...$$ block on its own line with nothing else on that line.\n- Keep each step header on its own line in the format: ### Step N: Apply $<gate notation>$\n- IMPORTANT: make sure your response is complete and not cut off. Always finish with a brief concluding sentence about the final state.\n\nInitial state: $|\\psi_0\\rangle$ = ${stepsResult.initial.unicode}\n\n${stepsText}${nodeContextText}\n\n${lengthGuidance} Focus on intuition and physical meaning.`;
+       const response = await fetch(
+-        "https://api.mistral.ai/v1/chat/completions",
++        "https://api.groq.com/openai/v1/chat/completions",
+         {
+           method: "POST",
+           headers: {
+@@ -853,14 +853,14 @@ export function QasmDiracPanel(props: Props) {
+             Authorization: `Bearer ${token}`,
+           },
+           body: JSON.stringify({
+-            model: "mistral-small-latest",
++            model: "openai/gpt-oss-120b",
+             messages: [{ role: "user", content: prompt }],
+             max_tokens: 4000,
+           }),
+         },
+       );
+       if (!response.ok)
+-        throw new Error(`Mistral API error: ${response.status}`);
++        throw new Error(`Groq API error: ${response.status}`);
+       const data = await response.json();
+       const rawExplanation =
+         data.choices?.[0]?.message?.content ?? "No explanation received.";
+@@ -1738,7 +1738,7 @@ export function QasmDiracPanel(props: Props) {
+                   ? "border-purple-200 text-purple-400 opacity-60"
+                   : "border-purple-300 hover:bg-purple-50 text-purple-600"
+               }`}
+-              title="Explain steps with Mistral AI"
++              title="Explain steps with Groq"
+             >
+               <span>{mistralLoading ? "⟳" : "✦"}</span>
+               {mistralLoading ? "Explaining..." : "Explain"}
+diff --git a/src/components/latexExport.ts b/src/components/latexExport.ts
+index b697aab..0335b17 100644
+--- a/src/components/latexExport.ts
++++ b/src/components/latexExport.ts
+@@ -978,7 +978,7 @@ ${probabilities.map((c) => `    \\hline\n    $${c.label}$ & $${c.value}\\%$ \\\\
+   const aiSection = aiExplanation
+     ? `\\section{AI Explanation of the Computation}
+ 
+-\\textit{The following explanation was generated by an AI assistant (Mistral AI) and provides an intuitive understanding of the quantum circuit computation.}
++\\textit{The following explanation was generated by an AI assistant (Groq) and provides an intuitive understanding of the quantum circuit computation.}
+ 
+ \\vspace{0.5em}
+ ${markdownToLatex(aiExplanation)}
+diff --git a/src/components/modals/configModal.tsx b/src/components/modals/configModal.tsx
+index 811d849..2e3b572 100644
+--- a/src/components/modals/configModal.tsx
++++ b/src/components/modals/configModal.tsx
+@@ -569,8 +569,8 @@ export const ConfigModal = ({
+                 />
+               </Setting>
+               <Setting
+-                label="OpenAI Token"
+-                info="API key for OpenAI models, used by the AI features. Leave it empty if you do not use OpenAI."
++                label="Groq Token"
++                info="API key for Groq, used by Algorithm Detection. Model Generation uses the key of the generation backend."
+               >
+                 <TextInput
+                   type="password"
+@@ -578,16 +578,6 @@ export const ConfigModal = ({
+                   onChange={setLocalOpenAIToken}
+                 />
+               </Setting>
+-              <Setting
+-                label="Mistral Token"
+-                info="API key for Mistral models, used by the AI features. Leave it empty if you do not use Mistral."
+-              >
+-                <TextInput
+-                  type="password"
+-                  value={localMistralToken}
+-                  onChange={setLocalMistralToken}
+-                />
+-              </Setting>
+             </Section>
+           </div>
+         )}
+diff --git a/src/components/tours/registry.tsx b/src/components/tours/registry.tsx
+index 1b179bd..340b862 100644
+--- a/src/components/tours/registry.tsx
++++ b/src/components/tours/registry.tsx
+@@ -180,7 +180,7 @@ export const tours: Record<TourId, TourDef> = {
+       {
+         target: '[data-tour="config-tab-ai"]',
+         content:
+-          "AI Features: the OpenAI token is used by Algorithm Detection, the Mistral token by Model Generation.",
++          "AI Features: the Groq token is used by Algorithm Detection.",
+         before: click("config-tab-ai"),
+       },
+       {
+@@ -380,7 +380,7 @@ export const tours: Record<TourId, TourDef> = {
+       {
+         target: '[data-tour="algo-find"]',
+         content:
+-          "Find Algorithms searches with an OpenAI model. This requires an OpenAI token in Configuration → AI Features.",
++          "Find Algorithms searches with a language model on Groq. This requires a Groq token in Configuration → AI Features.",
+         before: (env) => env.showAlgorithmStep(2),
+       },
+       {
+@@ -431,7 +431,7 @@ export const tours: Record<TourId, TourDef> = {
+       {
+         target: '[data-tour="gen-submit"]',
+         content:
+-          "Submit Prompt starts a generation job and closes the modal; rejected prompts notify you via an error message. This requires a Mistral token in Configuration → AI Features.",
++          "Submit Prompt starts a generation job and closes the modal; rejected prompts notify you via an error message. This requires a Groq key in the .env file.",
+         before: (env) => env.showMissingValues(false),
+       },
+       {

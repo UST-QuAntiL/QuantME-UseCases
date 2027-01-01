@@ -16,25 +16,30 @@ Furthermore, it provides an integrated toolchain to model, transform, deploy, an
 * [Script Splitter](https://github.com/UST-QuAntiL/qscript-splitter): A service analyzing Python scripts to detect quantum and classical parts, which are then orchestrated by a generated workflow model.
 * [Pattern Atlas](https://github.com/PatternAtlas): A graphical tool for authoring and visualizing patterns and pattern languages.
 
-### CLOSER 2026 - Prototype
+### MODELSWARD 2027 - Prototype
 
-In this [paper](https://doi.org/10.5220/0014687400004039), we present a low-code platform for modeling quantum algorithms and executing them in hybrid cloud environments. A suitable algorithm is selected for a problem described in natural language, modeled graphically, and transformed into an executable workflow. The required classical services, e.g., the optimizer of a variational algorithm, are deployed automatically.
-The corresponding models, as well as instructions on how to set up the environment and execute the application can be found [here](2026-closer).
-
-### DH 2026 - Prototype
-
-In this [poster](https://doi.org/10.5281/zenodo.21495908), we show how low-code approaches make quantum computing accessible to the digital humanities. Using a use case from computational musicology, songs are grouped by their musical features with quantum clustering. The analysis is modeled graphically and transformed into an executable workflow, which makes it transparent and reproducible.
-The corresponding models, as well as instructions on how to set up the environment and execute the application can be found [here](2026-dh).
+In this paper, we present a pipeline that generates executable quantum low-code models from natural language. A large language model extracts the requirements and generates an intermediate representation, from which the model is constructed deterministically, validated, and iteratively refined.
+The evaluation data, as well as instructions on how to set up the environment and execute the application can be found [here](2027-modelsward).
 
 ### QUANCOM 2026 - Prototype
 
 In this paper, we present a collaborative low-code platform for quantum computing that enables users with different levels of expertise to work together in a shared environment. The platform aims to reduce the steep learning curve of quantum computing while supporting collaboration between experts and non-experts. By providing accessible abstractions and a shared workspace, it facilitates knowledge exchange and enables growing teams to develop quantum applications collaboratively.
 The corresponding models, as well as instructions on how to set up the environment and execute the application can be found [here](2026-quancom).
 
+### DH 2026 - Prototype
+
+In this [poster](https://doi.org/10.5281/zenodo.21495908), we show how low-code approaches make quantum computing accessible to the digital humanities. Using a use case from computational musicology, songs are grouped by their musical features with quantum clustering. The analysis is modeled graphically and transformed into an executable workflow, which makes it transparent and reproducible.
+The corresponding models, as well as instructions on how to set up the environment and execute the application can be found [here](2026-dh).
+
 ### QUANTICS 2026 - Prototype
 
 Developing quantum applications remains challenging for domain experts due to the complexity of quantum algorithms, hardware constraints, and implementation-specific requirements. To address this challenge, the paper introduces the concepts of domain blocks and domain profiles, enabling domain experts to describe their problems using domain-specific concepts rather than low-level quantum constructs. Based on these abstractions, the platform supports AI-assisted selection and composition of suitable quantum algorithms and services, simplifying the development of quantum applications across different domains.
 The corresponding models, as well as instructions on how to set up the environment and execute the application can be found [here](2026-quantics).
+
+### CLOSER 2026 - Prototype
+
+In this [paper](https://doi.org/10.5220/0014687400004039), we present a low-code platform for modeling quantum algorithms and executing them in hybrid cloud environments. A suitable algorithm is selected for a problem described in natural language, modeled graphically, and transformed into an executable workflow. The required classical services, e.g., the optimizer of a variational algorithm, are deployed automatically.
+The corresponding models, as well as instructions on how to set up the environment and execute the application can be found [here](2026-closer).
 
 ### ICWE 2024 - Tutorial
 
