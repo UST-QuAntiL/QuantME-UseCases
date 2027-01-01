@@ -1,0 +1,163 @@
+name: closer-2026
+
+x-qunicorn-environment: &qunicorn-environment
+  BROKER_URL: "redis://qunicorn-redis:6379"
+  DB_URL: "postgresql+psycopg://postgres:passwd@qunicorn-postgres:5432/qunicorn"
+  NUMBA_CACHE_DIR: "/app/cache"
+
+services:
+  ## Low-code modeler (Qonstruct)
+  frontend:
+    build:
+      context: .
+      # Builds the modeler from source at a fixed commit
+      dockerfile_inline: |
+        FROM node:20-alpine
+        WORKDIR /low-code-modeler
+        ADD https://github.com/LEQO-Framework/low-code-modeler.git#2e8bef416d97d4a2a8cf472029ee3eb03c26db32 .
+        RUN npm install -g pnpm@9.15.2 && pnpm install --frozen-lockfile
+        EXPOSE 4242
+        CMD ["pnpm", "run", "exposed-port"]
+    image: qonstruct:2e8bef4
+    env_file:
+      - .env
+    environment:
+      # Address used by the services that are deployed by OpenTOSCA
+      VITE_HOST_IP: &public-hostname ${PUBLIC_HOSTNAME:?Set PUBLIC_HOSTNAME in the .env file to the IP address of your computer}
+    ports:
+      - "4242:4242"
+
+  ## Transforms low-code models into workflows and quantum circuits
+  leqo-backend:
+    image: ghcr.io/leqo-framework/leqo-backend:main
+    environment:
+      POSTGRES_USER: leqo
+      POSTGRES_PASSWORD: unsave_passwd
+      POSTGRES_DB: qasm
+      POSTGRES_PORT: 5432
+      POSTGRES_HOST: leqo-postgres
+      SQLALCHEMY_DRIVER: postgresql+psycopg
+      QISKIT_COMPAT_MODE: "TRUE"
+    depends_on:
+      leqo-postgres:
+        condition: service_healthy
+    ports:
+      - "8000:80"
+
+  leqo-postgres:
+    image: postgres:16
+    shm_size: 128mb
+    environment:
+      POSTGRES_USER: leqo
+      POSTGRES_PASSWORD: unsave_passwd
+      POSTGRES_DB: qasm
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U leqo -d qasm"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ## Executes the quantum circuits (Qunicorn)
+  qunicorn-server:
+    image: ghcr.io/qunicorn/qunicorn-core:main
+    environment:
+      <<: *qunicorn-environment
+      CONTAINER_MODE: server
+      SERVER_PORT: 8080
+    depends_on:
+      qunicorn-postgres:
+        condition: service_healthy
+      qunicorn-redis:
+        condition: service_started
+    ports:
+      - "8080:8080"
+
+  qunicorn-worker:
+    image: ghcr.io/qunicorn/qunicorn-core:main
+    environment:
+      <<: *qunicorn-environment
+      CONTAINER_MODE: worker
+    depends_on:
+      qunicorn-postgres:
+        condition: service_healthy
+      qunicorn-redis:
+        condition: service_started
+
+  qunicorn-redis:
+    image: redis:7
+
+  qunicorn-postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: passwd
+      POSTGRES_DB: qunicorn
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d qunicorn"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ## Executes the workflows
+  camunda-engine:
+    image: planqk/camunda-process-view-plugins:v1.0.2
+    environment:
+      SERVER_PORT: 8090
+    ports:
+      - "8090:8090"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  ## OpenTOSCA ecosystem: deploys the services that are needed by the workflow
+  winery:
+    build:
+      context: .
+      # Contains the deployment models of the modeler
+      dockerfile_inline: |
+        FROM opentosca/winery:v3.0.9-M1
+        ENV WINERY_REPOSITORY_PATH /var/repository/modulo
+        ADD --chown=winery https://github.com/LEQO-Framework/low-code-modeler.git#2e8bef416d97d4a2a8cf472029ee3eb03c26db32:docker/initialized-winery/tosca-definitions /var/repository/modulo
+    image: closer-2026/winery
+    environment:
+      WINERY_HOSTNAME: *public-hostname
+      WORKFLOWMODELER_HOSTNAME: *public-hostname
+      TOPOLOGYMODELER_HOSTNAME: *public-hostname
+      CONTAINER_HOSTNAME: *public-hostname
+    ports:
+      - "8093:8080"
+
+  opentosca-container:
+    image: opentosca/container:v3.1.6
+    environment:
+      CONTAINER_HOSTNAME: *public-hostname
+      ENGINE_IA_HOSTNAME: engine-ia-jdk8
+      ENGINE_IA_PORT: 8080
+      ENGINE_IA_JAVA17_HOSTNAME: engine-ia-jdk17
+      ENGINE_IA_JAVA17_PORT: 8080
+      ENGINE_PLAN_BPEL_HOSTNAME: engine-plan
+      CONTAINER_DEPLOYMENT_TESTS: "false"
+    ports:
+      - "1337:1337"
+      - "8081-8087:8081-8087"
+
+  engine-plan:
+    image: opentosca/ode:v2.4.0
+    ports:
+      - "9763:9763"
+
+  engine-ia-jdk8:
+    image: opentosca/engine-ia:v2.1.0
+    ports:
+      - "8091:8080"
+
+  engine-ia-jdk17:
+    image: opentosca/engine-ia:latest-jdk17
+    ports:
+      - "7424:8080"
+
+  # Docker engine in which the services are deployed.
+  # It has no authentication, so its port must not be published.
+  dind:
+    image: docker:20.10-dind
+    privileged: true
+    environment:
+      DOCKER_TLS_CERTDIR: ""
